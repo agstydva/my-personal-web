@@ -102,6 +102,17 @@ const EducationCard = ({ institution, degree, address, websiteUrl, imageSrc }) =
 
 const workingExperienceData = [
     {
+        id: 3,
+        company: 'PT TACI (TD Automotive Compressor Indonesia)',
+        role: 'Software Developer',
+        period: 'September 2026 - Present',
+        description: 'Interned at PT TACI (TD Automotive Compressor Indonesia) as a Fullstack Software Developer in the IT Division, developing and enhancing internal business applications and systems to support company operations and client requirements.',
+        imageSrc: '/images/taci_building.jpeg',
+        logoSrc: '/images/taci_logo.png',
+        path: '/work/taci',
+        disabled: true
+    },
+    {
         id: 2,
         company: 'PT Biro Klasifikasi Indonesia (Persero)',
         role: 'IT Data Management',
@@ -109,7 +120,8 @@ const workingExperienceData = [
         description: 'Interned at PT Biro Klasifikasi Indonesia (Persero), an Indonesian state-owned company providing classification, inspection, testing, and certification services for maritime, offshore, and industrial sectors. Gained experience in Information Technology, with exposure to data management and data governance to support efficient and reliable operations.',
         imageSrc: '/images/bki2.png',
         logoSrc: '/images/bki_logo.jpg',
-        path: '/work/bki'
+        path: '/work/bki',
+        disabled: true
     },
     {
         id: 1,
@@ -159,7 +171,7 @@ const WorkingExperienceCard = ({ exp }) => (
                 </div>
 
                 <Link
-                    to={exp.path}
+                    to={exp.disabled ? '/under-construction' : exp.path}
                     className="mt-6 self-start inline-flex items-center justify-center bg-black text-white font-semibold py-2.5 px-8 rounded shadow-md transition-all duration-300 
                                w-full md:w-auto 
                                md:hover:scale-105 md:hover:shadow-xl md:hover:bg-indigo-600 md:hover:-translate-y-1"

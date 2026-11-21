@@ -6,6 +6,7 @@ import UnderConstruction from '../pages/UnderConstruction';
 // Import halaman detail untuk Work Experience
 import PtYujuDetail from '../pages/work/ptyuju';
 import Bki from '../pages/work/bki';
+import Taci from '../pages/work/taci';
 
 // Import halaman detail untuk Volunteer Experience
 import Aflaiesec from '../pages/volunteer/aflaiesec';
@@ -40,6 +41,7 @@ const AppRouter = () => {
       {/* Route untuk Work */}
       <Route path="/work/ptyuju" element={<PtYujuDetail />} />
       <Route path="/work/bki" element={<Bki />} />
+      <Route path="/work/taci" element={<Taci />} />
 
       {/* Route untuk Volunteer */}
       <Route path="/volunteer/staffAhliCompas" element={<StaffAhliCompas />} />
