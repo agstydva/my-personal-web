@@ -110,7 +110,8 @@ const workingExperienceData = [
         imageSrc: '/images/taci_building.jpeg',
         logoSrc: '/images/taci_logo.png',
         path: '/work/taci',
-        disabled: true
+        disabled: true,
+        imagePosition: 'right center'
     },
     {
         id: 2,
@@ -143,6 +144,7 @@ const WorkingExperienceCard = ({ exp }) => (
                     src={exp.imageSrc}
                     alt={exp.company}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    style={{ objectPosition: exp.imagePosition || 'center' }}
                     onError={(e) => { e.target.onerror = null; e.target.src = "https://via.placeholder.com/600x400/F3F4F6/6B7280?text=Workplace+Image" }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
