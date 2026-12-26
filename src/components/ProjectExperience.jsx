@@ -312,7 +312,7 @@ const ProjectCard = ({ project }) => (
       <Link
         to={project.path || "/under-construction"}
         /* hover button */
-        className="w-full mt-auto bg-black text-white font-semibold py-2.5 rounded shadow-md hover:bg-indigo-800 hover:shadow-indigo-200 hover:-translate-y-1 transition-all duration-300 text-sm block text-center"
+        className="w-full mt-auto py-2.5 text-sm block text-center bg-slate-900 hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
       >
         View Project
       </Link>

@@ -175,9 +175,7 @@ const WorkingExperienceCard = ({ exp }) => (
 
                 <Link
                     to={exp.disabled ? '/under-construction' : exp.path}
-                    className="mt-6 self-start inline-flex items-center justify-center bg-black text-white font-semibold py-2.5 px-8 rounded shadow-md transition-all duration-300 
-                               w-full md:w-auto 
-                               md:hover:scale-105 md:hover:shadow-xl md:hover:bg-indigo-600 md:hover:-translate-y-1"
+                    className="mt-6 self-start inline-flex items-center justify-center w-full md:w-auto py-2.5 px-8 bg-slate-900 hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
                 >
                     View Working Experience
                 </Link>

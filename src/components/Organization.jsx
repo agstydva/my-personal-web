@@ -231,7 +231,7 @@ const OrganizationCard = ({ org }) => (
 
             <Link
                 to={org.path}
-                className="w-full mt-auto bg-black text-white font-semibold py-2 rounded shadow-md transition-all duration-300 hover:bg-gray-800 hover:shadow-xl hover:scale-105 hover:-translate-y-0.5 text-sm block text-center"
+                className="w-full mt-auto py-2 text-sm block text-center bg-slate-900 hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
             >
                 View Activities
             </Link>
