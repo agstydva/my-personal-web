@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import ScrollReveal from './ScrollReveal';
 
 const organizationData = [
@@ -185,7 +186,7 @@ const organizationData = [
     },
 ];
 
-const OrganizationCard = ({ org }) => (
+const OrganizationCard = ({ org, role, period, cardHint, viewLabel }) => (
     <div className="group bg-white dark:bg-slate-900 rounded-lg shadow-xl dark:shadow-none overflow-hidden border border-gray-200 dark:border-slate-800 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-gray-300 dark:hover:border-indigo-500/50 flex flex-col h-full">
 
         {/* IMAGE CONTAINER */}
@@ -202,7 +203,7 @@ const OrganizationCard = ({ org }) => (
 
         <div className="p-4 flex flex-col flex-grow">
             <h3 className="text-lg font-bold text-gray-900 dark:text-slate-50 mb-4 line-clamp-2 min-h-[3.5rem] group-hover:text-black dark:group-hover:text-indigo-400 transition-colors">
-                {org.role}
+                {role}
             </h3>
 
             <div className="flex items-start mb-4 space-x-3">
@@ -220,36 +221,37 @@ const OrganizationCard = ({ org }) => (
                         {org.organization}
                     </p>
                     <p className="text-xs text-gray-500 dark:text-slate-400 mt-1">
-                        {org.period}
+                        {period}
                     </p>
                 </div>
             </div>
 
             <p className="text-sm text-gray-600 dark:text-slate-300 mb-4 line-clamp-3">
-                Click the button below to see the full details of my contribution and activities in this role.
+                {cardHint}
             </p>
 
             <Link
                 to={org.path}
-                className="w-full mt-auto py-2 text-sm block text-center bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+                className="w-full mt-auto py-2 px-3 text-sm block text-center whitespace-nowrap bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
             >
-                View Activities
+                {viewLabel}
             </Link>
         </div>
     </div>
 );
 
 const Organization = () => {
+    const { t } = useTranslation();
     return (
         <section id="organization" className="px-6 sm:px-12 lg:px-24 xl:px-40 py-10 dark:bg-slate-950 transition-colors duration-300">
 
             <ScrollReveal animation="fade-up" duration={800}>
                 <div className="flex flex-col items-center justify-center gap-3">
                     <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center">
-                        Organization, Committee, & Volunteer Experience
+                        {t('sections.organization.title')}
                     </h2>
                     <p className="text-slate-500 dark:text-slate-400 font-medium max-w-6xl mx-auto mb-10 leading-relaxed text-sm sm:text-base text-center">
-                        Summary of organizational, committee, and volunteer experiences focused on leadership growth and personal and professional development.
+                        {t('sections.organization.subtitle')}
                     </p>
                 </div>
             </ScrollReveal>
@@ -263,7 +265,13 @@ const Organization = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-8">
                 {organizationData.map((org, index) => (
                     <ScrollReveal key={org.id} animation="fade-up" delay={(index % 4) * 150} duration={1000}>
-                        <OrganizationCard org={org} />
+                        <OrganizationCard
+                            org={org}
+                            role={t(`organizations.${org.id}.role`, { defaultValue: org.role })}
+                            period={t(`organizations.${org.id}.period`, { defaultValue: org.period })}
+                            cardHint={t('organizations.cardHint')}
+                            viewLabel={t('buttons.viewActivities')}
+                        />
                     </ScrollReveal>
                 ))}
             </div>

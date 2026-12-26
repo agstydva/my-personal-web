@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom' // 1. Wajib import ini
 import './index.css'
+import './i18n'
 
 // Pastikan import ini mengarah ke file routing kamu.
 // Jika di dalam App.jsx isinya memanggil AppRouter, maka biarkan import App ini.

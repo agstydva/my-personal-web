@@ -1,0 +1,720 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "skills": "Keahlian",
+    "work": "Pengalaman",
+    "projects": "Proyek",
+    "education": "Pendidikan",
+    "organization": "Organisasi",
+    "selectLanguage": "Pilih bahasa",
+    "switchToDark": "Ubah ke mode gelap",
+    "switchToLight": "Ubah ke mode terang",
+    "openMenu": "Buka menu navigasi",
+    "closeMenu": "Tutup menu navigasi"
+  },
+  "hero": {
+    "introName": "Saya Dava,",
+    "role": "Mahasiswa Ilmu Komputer",
+    "bio": "Mahasiswa Ilmu Komputer di <uni>Universitas Negeri Jakarta</uni> dengan minat kuat di bidang <interests>Data Analyst, Fullstack Development, Business Analyst, serta Digitalisasi & Otomasi Industri</interests>, didorong oleh motivasi tinggi untuk terus belajar dan mengembangkan diri, serta bersemangat menerapkan keterampilan teknis, analitis, dan kolaboratif untuk menghadirkan solusi nyata yang berdampak."
+  },
+  "sections": {
+    "skills": {
+      "title": "Tech Stack",
+      "subtitle": "Alat dan teknologi yang sering saya gunakan."
+    },
+    "work": {
+      "title": "Pengalaman Kerja",
+      "subtitle": "Ringkasan pengalaman magang dan kerja yang berkontribusi pada pengembangan keterampilan praktis, profesionalisme, dan kerja sama tim."
+    },
+    "projects": {
+      "title": "Pengalaman Proyek",
+      "subtitle": "Ringkasan proyek akademik dan pribadi yang berfokus pada penerapan konsep, pemecahan masalah, dan pencapaian hasil praktis.",
+      "empty": "Belum ada proyek dalam kategori \"{{category}}\""
+    },
+    "certifications": {
+      "title": "Sertifikasi & Pelatihan Teknis",
+      "subtitle": "Kumpulan sertifikasi profesional dan pelatihan yang telah diselesaikan untuk mengembangkan keterampilan teknis dan analitis."
+    },
+    "education": {
+      "title": "Pendidikan"
+    },
+    "organization": {
+      "title": "Pengalaman Organisasi, Kepanitiaan, & Relawan",
+      "subtitle": "Ringkasan pengalaman organisasi, kepanitiaan, dan relawan yang berfokus pada pertumbuhan kepemimpinan serta pengembangan diri dan profesional."
+    }
+  },
+  "projectFilters": {
+    "All": "Semua",
+    "Web Development": "Pengembangan Web",
+    "Data Science & Analyst": "Data Science & Analis",
+    "Project Manager": "Manajer Proyek",
+    "UI/UX Design": "Desain UI/UX",
+    "Mobile App": "Aplikasi Mobile",
+    "Machine Learning": "Machine Learning",
+    "Robotics": "Robotika"
+  },
+  "buttons": {
+    "downloadResume": "Unduh Resume",
+    "downloadPortfolio": "Unduh Portofolio",
+    "viewWorkingExperience": "Lihat Pengalaman Kerja",
+    "viewProject": "Lihat Proyek",
+    "visitInstitution": "Kunjungi Institusi",
+    "viewActivities": "Lihat Aktivitas",
+    "getInTouch": "Hubungi Saya",
+    "backToDashboard": "Kembali ke Dashboard",
+    "githubRepo": "Repositori GitHub",
+    "fullReport": "Laporan Lengkap",
+    "liveDemo": "Demo Langsung"
+  },
+  "footer": {
+    "bio": "Mahasiswa Ilmu Komputer di Universitas Negeri Jakarta. Berfokus pada Fullstack Development, Analisis Data, Digitalisasi & Otomasi Industri, serta menciptakan pengalaman digital yang bermakna.",
+    "navigation": "Navigasi",
+    "connectWithMe": "Terhubung dengan Saya",
+    "links": {
+      "home": "Beranda",
+      "skills": "Keahlian",
+      "experience": "Pengalaman",
+      "education": "Pendidikan",
+      "organization": "Organisasi"
+    }
+  },
+  "underConstruction": {
+    "title": "Halaman Sedang Dibuat",
+    "message": "Mohon maaf, halaman ini masih dalam tahap pengembangan oleh <author>Agastya Dava</author>. Silakan kembali lagi nanti atau <note>jika ingin melihat bisa di LinkedIn!</note>"
+  },
+  "education": {
+    "unj": {
+      "degree": "Sarjana (S1), Ilmu Komputer"
+    },
+    "smk": {
+      "degree": "Sekolah Menengah Kejuruan, Teknik Elektronika Industri"
+    }
+  },
+  "work": {
+    "3": {
+      "role": "Software Developer",
+      "period": "September 2026 - Sekarang",
+      "description": "Magang di PT TACI (TD Automotive Compressor Indonesia) sebagai Fullstack Software Developer di Divisi IT, mengembangkan dan menyempurnakan aplikasi serta sistem bisnis internal untuk mendukung operasional perusahaan dan kebutuhan klien."
+    },
+    "2": {
+      "role": "IT Data Management",
+      "period": "April 2026 - Agustus 2026",
+      "description": "Magang di PT Biro Klasifikasi Indonesia (Persero), BUMN Indonesia yang menyediakan layanan klasifikasi, inspeksi, pengujian, dan sertifikasi untuk sektor maritim, lepas pantai, dan industri. Memperoleh pengalaman di bidang Teknologi Informasi dengan eksposur pada manajemen data dan tata kelola data (Data Governance) untuk mendukung operasional yang efisien dan andal."
+    },
+    "1": {
+      "role": "Assembly Engineer & Quality Control",
+      "period": "Juli 2020 - Januari 2021",
+      "description": "Magang di PT Yuju Indonesia, perusahaan manufaktur plastic injection molding di Cikarang, pada Departemen Assembly dan Quality Control saat kelas 10–11 SMK. Memperoleh pengalaman langsung dalam proses produksi, jaminan kualitas, dan efisiensi operasional."
+    }
+  },
+  "projects": {
+    "1": {
+      "roles": "Project Lead & Fullstack Web Developer",
+      "date": "Oktober 2024 - Desember 2024",
+      "description": "Platform web kuliner yang mengintegrasikan frontend responsif dengan fitur pencarian resep makanan yang interaktif dan dinamis."
+    },
+    "2": {
+      "roles": "Data Analyst",
+      "date": "November 2025 - Desember 2025",
+      "description": "Laporan analisis data transaksi kartu kredit dan segmentasi pelanggan untuk mengidentifikasi pola belanja serta rasio utilisasi kredit."
+    },
+    "3": {
+      "roles": "Project Lead & Flutter Developer",
+      "date": "November 2024 - Desember 2024",
+      "description": "Aplikasi mobile untuk pengelolaan keuangan pribadi dan pelacakan kebiasaan ramah lingkungan guna membantu pengguna mencatat transaksi dan menerapkan gaya hidup berkelanjutan."
+    },
+    "4": {
+      "roles": "Data Analyst",
+      "date": "Desember 2025 - Januari 2026",
+      "description": "Analisis aturan asosiasi transaksi ritel menggunakan algoritma Apriori untuk menemukan pola kombinasi produk dan strategi cross-selling."
+    },
+    "5": {
+      "roles": "Project Lead & Web Developer",
+      "date": "Oktober 2025 - Desember 2025",
+      "description": "Sistem Informasi Manajemen Kesehatan berbasis web yang dibangun untuk mempermudah rekam medis elektronik, penjadwalan layanan, dan pengelolaan data pasien."
+    },
+    "6": {
+      "roles": "Data Analyst",
+      "date": "November 2025 - Desember 2025",
+      "description": "Analisis kohort dan retensi pengguna yang mengukur keterlibatan pengguna aktif bulanan/harian (MAU/DAU) serta mengidentifikasi pemicu utama churn."
+    },
+    "7": {
+      "roles": "Data Analyst",
+      "date": "Oktober 2025 - November 2025",
+      "description": "Dashboard visualisasi data interaktif untuk memantau performa penjualan ritel, tren pendapatan, kontribusi produk, dan wilayah bisnis utama."
+    },
+    "8": {
+      "roles": "Project Lead & Mobile App Developer",
+      "date": "Desember 2025 - Januari 2026",
+      "description": "Aplikasi mobile Android modern untuk rekomendasi film dan fitur nonton bareng interaktif yang dibangun menggunakan Kotlin dan Jetpack Compose."
+    },
+    "9": {
+      "roles": "UI/UX Designer",
+      "date": "November 2023",
+      "description": "Desain UI/UX dan prototipe aplikasi perbandingan harga yang dirancang untuk membantu pengguna menemukan penawaran terbaik di berbagai platform belanja."
+    },
+    "10": {
+      "roles": "Data Analyst",
+      "date": "April 2026 - Sekarang",
+      "description": "Proyek analisis data dan tata kelola data (Data Governance) selama magang di PT Biro Klasifikasi Indonesia (Persero). (Template / Siap diisi)"
+    },
+    "11": {
+      "roles": "Data Analyst",
+      "date": "Juli 2025 - Agustus 2025",
+      "description": "Dashboard analitik bisnis untuk mengevaluasi performa lini produk supermarket, metode pembayaran pelanggan, dan tingkat kepuasan."
+    },
+    "12": {
+      "roles": "Project Lead & Entrepreneur",
+      "date": "September 2025 - Februari 2026",
+      "description": "Platform web bisnis kuliner dan inisiatif pemasaran yang dirancang untuk mendukung operasional dan pertumbuhan bisnis makanan."
+    },
+    "13": {
+      "roles": "UI/UX Designer",
+      "date": "Oktober 2024 - November 2024",
+      "description": "Desain UI/UX dan design system e-commerce bahan pangan segar dengan alur checkout yang intuitif serta tampilan visual yang konsisten."
+    },
+    "14": {
+      "roles": "Project Lead & Fullstack Web Developer",
+      "date": "April 2025 - Juli 2025",
+      "description": "Platform web e-commerce perlengkapan olahraga modern yang dilengkapi katalog produk dinamis, pengelolaan keranjang belanja, dan transaksi online."
+    },
+    "15": {
+      "roles": "Data Analyst",
+      "date": "Oktober 2024 - November 2024",
+      "description": "Dashboard visualisasi data yang memantau tren kasus Covid-19 di berbagai wilayah Indonesia, kurva pemulihan, dan metrik risiko."
+    },
+    "16": {
+      "roles": "Data Analyst",
+      "date": "Januari 2026 - Februari 2026",
+      "description": "Analisis segmentasi pelanggan menggunakan klastering K-Means untuk mengelompokkan profil pengguna berdasarkan data demografis dan perilaku."
+    },
+    "17": {
+      "roles": "Project Lead & Machine Learning",
+      "date": "Juni 2026 - Juli 2026",
+      "description": "Pipeline machine learning end-to-end untuk memprediksi risiko kekambuhan kanker payudara berdasarkan fitur klinis pasien dan evaluasi model."
+    },
+    "18": {
+      "roles": "Data Analyst",
+      "date": "April 2026 - Sekarang",
+      "description": "Proyek profiling data, pembersihan data, dan visualisasi metrik internal selama magang di PT Biro Klasifikasi Indonesia (Persero). (Template / Siap diisi)"
+    },
+    "19": {
+      "roles": "Project Lead & Fullstack Web Developer",
+      "date": "April 2026 - Juli 2026",
+      "description": "Aplikasi web kesejahteraan digital dan produktivitas dengan pelacakan kebiasaan, pengingat istirahat, dan pemantauan beban kerja untuk kesehatan karyawan."
+    },
+    "20": {
+      "roles": "Web Developer",
+      "date": "April 2026 - Juli 2026",
+      "description": "Website dokumentasi interaktif untuk proyek STEM yang mendukung UN SDGs Tujuan 3 (Kesehatan yang Baik) dan Tujuan 4 (Pendidikan Berkualitas)."
+    },
+    "21": {
+      "roles": "Fullstack Web Developer",
+      "date": "Mei 2026 - Juni 2026",
+      "description": "Platform web pelaporan warga digital yang memungkinkan masyarakat menyampaikan pengaduan dan masukan terkait infrastruktur publik dan isu lingkungan."
+    },
+    "22": {
+      "roles": "Fullstack Web Developer",
+      "date": "Juni 2026 - Agustus 2026",
+      "description": "Platform web pencarian dan rekomendasi film interaktif yang menampilkan informasi film mendetail, ulasan pengguna, dan rating."
+    },
+    "23": {
+      "roles": "Data Analyst",
+      "date": "April 2026 - Sekarang",
+      "description": "Proyek dashboard reporting dan visualisasi analitik data operasional selama magang di PT Biro Klasifikasi Indonesia (Persero). (Template / Siap diisi)"
+    }
+  },
+  "organizations": {
+    "cardHint": "Klik tombol di bawah ini untuk melihat detail lengkap kontribusi dan aktivitas saya dalam peran ini.",
+    "1": {
+      "role": "Kepala Staf Departemen Computer Academic & Science",
+      "period": "Maret 2025 - Maret 2026"
+    },
+    "2": {
+      "role": "Staf Divisi Acara PKKMB FMIPA UNJ 2025",
+      "period": "Juni 2025 - September 2025"
+    },
+    "3": {
+      "role": "Moderator PKKMB FMIPA 2025",
+      "period": "Agustus 2025"
+    },
+    "4": {
+      "role": "Steering Committee Divisi Acara PKKMB Ilmu Komputer 2025",
+      "period": "Juni 2025 - September 2025"
+    },
+    "5": {
+      "role": "Studi Banding BEMP Ilmu Komputer UNJ x HIMA Informatika ITERA",
+      "period": "Oktober 2025"
+    },
+    "6": {
+      "role": "Steering Committee Divisi Acara COMPARE 2025",
+      "period": "Mei 2025 - Juni 2025"
+    },
+    "7": {
+      "role": "MIPA Preneur Expo 2025",
+      "period": "September 2025"
+    },
+    "8": {
+      "role": "Studi Banding BEMP Ilmu Komputer UNJ x BEM Teknik Elektro UNJ",
+      "period": "Juli 2025"
+    },
+    "9": {
+      "role": "Staf Divisi Acara Ilmu Komputer Gathering 2024",
+      "period": "November 2024 - Desember 2024"
+    },
+    "10": {
+      "role": "Wakil Koordinator Divisi Acara PKKMB Ilmu Komputer 2024",
+      "period": "Juni 2024 - September 2024"
+    },
+    "11": {
+      "role": "Delegasi AIESEC Future Leaders 2024",
+      "period": "April 2024 - Agustus 2024"
+    },
+    "12": {
+      "role": "Staf Divisi Sponsorship Decode 2024",
+      "period": "Agustus 2024 - September 2024"
+    },
+    "13": {
+      "role": "Master of Ceremonies PKKMB Ilmu Komputer 2024 Hari ke-2",
+      "period": "Agustus 2024"
+    },
+    "14": {
+      "role": "Master of Ceremonies PKKMB Ilmu Komputer 2024 Hari ke-1",
+      "period": "Agustus 2024"
+    },
+    "15": {
+      "role": "Staf Divisi Humas & Desain Kabasta x Kabar Ilkomp 2024",
+      "period": "September 2024 - Oktober 2024"
+    },
+    "16": {
+      "role": "MIPA EXPO 2024",
+      "period": "Juli 2024"
+    },
+    "17": {
+      "role": "Staf Departemen Computer Academic & Science",
+      "period": "Maret 2024 - Maret 2025"
+    },
+    "18": {
+      "role": "Staf Divisi Sponsorship Workshop UI/UX Design 2024",
+      "period": "Juni 2024 - Juli 2024"
+    },
+    "19": {
+      "role": "Staf Divisi Acara Workshop COMPARE 2024",
+      "period": "Mei 2024 - Juni 2024"
+    },
+    "20": {
+      "role": "Relawan Pengajar Sekolah Menengah Kejuruan",
+      "period": "November 2023"
+    }
+  },
+  "certificates": {
+    "1": "Dasar Data Science",
+    "2": "Komputasi Ilmiah Python",
+    "3": "Structured Query Language (SQL)",
+    "4": "Dasar Analisis Data",
+    "5": "Desain UI/UX",
+    "6": "Desain Web Responsif",
+    "7": "Sertifikat Magang",
+    "8": "Algoritma dan Pemrograman",
+    "9": "Pengantar Bahasa Mandarin",
+    "10": "Tes Bahasa Inggris TOEIC",
+    "11": "Penghargaan COMPAS",
+    "12": "Generative AI dengan Microsoft Azure"
+  },
+  "detailCommon": {
+    "workplaceGallery": "Galeri Tempat Kerja",
+    "experienceDescription": "Deskripsi Pengalaman",
+    "keyResponsibilities": "Tanggung Jawab Utama",
+    "activities": "Aktivitas",
+    "activitiesGallery": "Galeri Aktivitas",
+    "eventDocumentation": "Dokumentasi Acara",
+    "documentation": "Dokumentasi",
+    "organizationGallery": "Galeri Organisasi",
+    "teachingDocumentation": "Dokumentasi Pengajaran",
+    "galleryActivity": "Galeri Aktivitas",
+    "productCatalog": "Katalog Produk Eatzy",
+    "contextAndMethodology": "Konteks & Metodologi",
+    "projectContext": "Konteks Proyek",
+    "visionAndMethodology": "Visi & Metodologi",
+    "detailedAnalysisBreakdowns": "Rincian Analisis Mendalam",
+    "detailedFeatureBreakdowns": "Rincian Fitur Mendalam",
+    "keyFeaturesAndDevelopment": "Fitur Utama & Pengembangan",
+    "projectMilestones": "Tahapan Proyek"
+  },
+  "workDetails": {
+    "bki": {
+      "role": "Magang Manajemen Data & Tata Kelola Data",
+      "period": "April 2026 - Sekarang",
+      "description": "PT Biro Klasifikasi Indonesia (Persero) adalah satu-satunya badan klasifikasi nasional di Indonesia. Dalam program magang ini, saya bergabung dengan tim Manajemen Data yang berfokus pada penetapan dan pemeliharaan standar kualitas data yang tinggi. Tugas saya mencakup mempelajari dan menerapkan kerangka kerja Data Governance, menjaga integritas data, serta mendukung transformasi digital organisasi melalui praktik manajemen data yang terstruktur.",
+      "jobdesk": [
+        "Mempelajari dan menganalisis kerangka kerja Data Governance dan Data Management berdasarkan praktik terbaik industri untuk meningkatkan kualitas dan konsistensi data.",
+        "Mendukung penerapan kebijakan dan standar data untuk memastikan keamanan, privasi, dan kepatuhan data di seluruh organisasi.",
+        "Membantu kegiatan profiling dan pembersihan data (cleansing) untuk menjaga akurasi serta keandalan basis data internal perusahaan.",
+        "Berkolaborasi dengan tim IT dan data dalam mendokumentasikan alur kerja data dan metadata guna meningkatkan keterlacakan serta efisiensi operasional.",
+        "Berpartisipasi dalam audit manajemen data berkala untuk mengidentifikasi area perbaikan pada arsitektur data dan proses tata kelola yang berjalan."
+      ]
+    },
+    "ptyuju": {
+      "role": "Assembly Engineer & Quality Control",
+      "period": "Juli 2020 - Januari 2021",
+      "description": "PT Yuju Indonesia adalah perusahaan manufaktur plastic injection molding yang berlokasi di Cikarang. Selama magang di kelas 10–11 SMK, saya ditempatkan di departemen Assembly dan Quality Control, mendukung proses perakitan serta melakukan inspeksi produk agar hasil produksi memenuhi standar kualitas dan kebutuhan operasional yang ditetapkan.",
+      "jobdesk": [
+        "Merakit komponen presisi sesuai Standard Operating Procedures (SOP), secara konsisten memproduksi 20+ boks per hari dengan 60+ komponen per boks untuk mendukung pencapaian 100% target produksi harian.",
+        "Melakukan inspeksi kualitas (Quality Control) guna memastikan kepatuhan produk terhadap standar manufaktur, mengidentifikasi dan memisahkan barang tidak sesuai untuk menekan tingkat cacat serta meningkatkan kualitas produk secara keseluruhan.",
+        "Mengkoordinasikan serah terima produk rakitan ke tahap manufaktur berikutnya dengan memastikan akurasi, keterlacakan, dan kesesuaian jadwal produksi untuk menjaga efisiensi lini.",
+        "Menyusun laporan produksi dan efisiensi harian yang berkontribusi pada pemantauan kinerja, evaluasi efektivitas lini perakitan, serta perbaikan operasional berbasis data."
+      ]
+    },
+    "taci": {
+      "role": "Magang Software Developer - Divisi IT",
+      "period": "September 2026 - Sekarang",
+      "description": "TACI (Telkom Akses Center Indonesia) merupakan anak perusahaan PT Telkom Indonesia yang berfokus pada infrastruktur jaringan akses dan layanan konektivitas di seluruh Indonesia. Sebagai Software Developer Intern di Divisi IT, saya terlibat dalam pengembangan dan pemeliharaan sistem perangkat lunak internal yang mendukung transformasi digital alur kerja operasional serta layanan perusahaan.",
+      "jobdesk": [
+        "Mengembangkan dan memelihara aplikasi berbasis web internal untuk mendukung proses operasional dan administrasi perusahaan di Divisi IT.",
+        "Berkolaborasi dengan tim IT untuk menganalisis kebutuhan sistem, merancang solusi perangkat lunak, serta mengimplementasikan fitur sesuai tujuan bisnis.",
+        "Berpartisipasi dalam code review dan pengujian perangkat lunak untuk memastikan kualitas, performa, dan keandalan aplikasi yang dikembangkan.",
+        "Membantu dokumentasi spesifikasi teknis, arsitektur sistem, dan alur pengembangan demi transfer pengetahuan serta pemeliharaan di masa mendatang.",
+        "Berkontribusi pada perbaikan berkelanjutan sistem yang ada dengan mengidentifikasi bug, mengusulkan peningkatan, dan menerapkan perbaikan dalam lingkungan pengembangan agile."
+      ]
+    }
+  },
+  "volunteerDetails": {
+    "acaraFakul": {
+      "period": "Juni 2025 - September 2025",
+      "activityTitle": "Staf Divisi Acara",
+      "aboutHeading": "Tentang PKKMB FMIPA",
+      "description": "PKKMB FMIPA UNJ merupakan program orientasi yang dirancang untuk memperkenalkan mahasiswa baru Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Negeri Jakarta kepada lingkungan akademik, nilai fakultas, peraturan, dan budaya kampus. Program ini bertujuan membantu mahasiswa beradaptasi dengan kehidupan kampus dengan menumbuhkan kedisiplinan, tanggung jawab, dan kolaborasi, sekaligus memberikan informasi penting mengenai sistem akademik, organisasi mahasiswa, serta peluang pengembangan diri dan profesional di FMIPA UNJ.",
+      "jobdesk": [
+        "Berkolaborasi dengan tim divisi acara beranggotakan 15 orang dalam merancang, merencanakan, dan melaksanakan program orientasi fakultas.",
+        "Mendukung logistik program, manajemen waktu, dan koordinasi kegiatan untuk memastikan kelancaran berbagai sesi berskala besar.",
+        "Membantu mengevaluasi keterlibatan peserta dan mengoptimalkan strategi acara sehingga menciptakan pengalaman orientasi yang lebih berdampak."
+      ],
+      "galleryCaptions": [
+        "Divisi Acara PKKMB FMIPA 2025",
+        "Tim Acara",
+        "Panitia PKKMB FMIPA 2025",
+        "Divisi Acara PKKMB FMIPA 2025"
+      ]
+    },
+    "aflaiesec": {
+      "period": "April 2024 - Agustus 2024",
+      "activityTitle": "Pengembangan Pemuda & Kepemimpinan",
+      "aboutHeading": "Tentang AIESEC",
+      "description": "AIESEC adalah organisasi internasional yang dipimpin mahasiswa untuk menyediakan peluang pengembangan kepemimpinan melalui program relawan dan pengalaman organisasi. Di Indonesia, termasuk AIESEC di Universitas Negeri Jakarta (UNJ), AIESEC menjadi wadah bagi mahasiswa untuk mengasah keterampilan praktis seperti kepemimpinan, kerja sama tim, komunikasi, dan manajemen proyek sambil terlibat dalam inisiatif lintas budaya dan sosial. Melalui kegiatannya, AIESEC di UNJ membantu mahasiswa memperoleh pengalaman nyata dan perspektif global yang lebih luas untuk pertumbuhan pribadi dan profesional.",
+      "jobdesk": [
+        "Berinteraksi dengan lebih dari 200+ peserta dari berbagai universitas seperti Universitas Indonesia (UI), Universitas Negeri Jakarta (UNJ), Universitas Trisakti, Universitas Gunadarma, dan lainnya untuk bertukar gagasan mengenai isu Gen Z dan tren global.",
+        "Berpartisipasi dalam kegiatan team building, termasuk permainan interaktif bersama anggota dari berbagai universitas yang meningkatkan keterampilan kolaborasi dan komunikasi lintas budaya.",
+        "Mengembangkan kemampuan kepemimpinan yang kuat melalui lokakarya dan pengalaman langsung.",
+        "Mengeksplorasi strategi pembuatan konten, termasuk merancang konten edukatif yang berdampak sesuai dengan audiens beragam dan tren digital.",
+        "Berkolaborasi dengan pelatih dan peserta untuk mendiskusikan ide yang dapat ditindaklanjuti serta mempresentasikan solusi kelompok pada sesi presentasi, di mana tim saya berhasil menyampaikan gagasannya."
+      ],
+      "galleryCaptions": [
+        "AFL AIESEC",
+        "AIESEC in UNJ",
+        "Sesi Lintas Budaya UI x UNJ x Trisakti",
+        "AIESEC in Trisakti",
+        "AIESEC in UNJ"
+      ]
+    },
+    "mipaExpo": {
+      "period": "Juli 2024",
+      "activityTitle": "Fasilitator MIPA EXPO BEMP Ilmu Komputer",
+      "aboutHeading": "Tentang MIPA EXPO",
+      "description": "MIPA EXPO adalah acara pameran yang diselenggarakan untuk memperkenalkan mahasiswa baru Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) kepada berbagai organisasi mahasiswa dan unit kegiatan di fakultas. Pameran ini menampilkan OPMAWA dan organisasi FMIPA seperti BEM, LLM, Kelompok Peneliti Muda, Desa Binaan, komunitas pecinta reptil dan tanaman, Tank MIPA, serta komunitas mahasiswa lainnya. Melalui acara ini, mahasiswa baru berkesempatan mengeksplorasi kegiatan kemahasiswaan, memahami peran organisasi, dan menemukan wadah yang mendukung minat, bakat, serta perkembangan akademik mereka di FMIPA.",
+      "jobdesk": [
+        "Menyampaikan informasi kepada mahasiswa baru mengenai berbagai organisasi di program studi Ilmu Komputer, termasuk Badan Eksekutif Mahasiswa (BEM) dan Lembaga Legislatif Mahasiswa (LLM), serta membimbing mereka cara bergabung sesuai minat.",
+        "Memfasilitasi diskusi bersama mahasiswa baru dengan memberikan wawasan mengenai peran BEM dan LLM untuk membantu mereka menentukan organisasi yang paling sesuai dengan minat dan tujuan pribadi.",
+        "Berbagi wawasan dan pengalaman kepada mahasiswa baru serta menjawab pertanyaan mereka mengenai program studi Ilmu Komputer."
+      ],
+      "galleryCaptions": [
+        "Panggung Utama MIPA EXPO",
+        "Area Pameran",
+        "Upacara Penutupan"
+      ]
+    },
+    "mipaPreneur": {
+      "period": "September 2025",
+      "activityTitle": "Pengembangan Kewirausahaan",
+      "aboutHeading": "Tentang MIPA Preneur UNJ",
+      "description": "MIPA Preneur adalah wadah kewirausahaan mahasiswa di lingkungan FMIPA UNJ yang bertujuan menumbuhkan pola pikir wirausaha dengan mendukung pengembangan ide bisnis menjadi produk siap pasar. Inisiatif ini memberi ruang bagi mahasiswa untuk menampilkan usaha rintisan mereka melalui pameran, memperkuat pemahaman tentang positioning produk, dan memperoleh pengalaman langsung di lingkungan bisnis nyata. Melalui program ini, produk mahasiswa diperkenalkan langsung kepada calon pelanggan sehingga mendorong pembelajaran praktis dalam pemasaran, komunikasi penjualan, kerja sama tim, dan interaksi pelanggan sambil menumbuhkan inovasi serta kreativitas di lingkungan akademik.",
+      "jobdesk": [
+        "Mempromosikan dan memasarkan produk buatan mahasiswa kepada pengunjung dan calon pelanggan dengan mengomunikasikan nilai serta keunggulan produk secara efektif.",
+        "Aktif terlibat dalam kegiatan penjualan langsung, membantu pembeli sepanjang proses pembelian untuk mendukung performa penjualan.",
+        "Berkolaborasi bersama anggota tim untuk mengoordinasikan upaya penjualan, mengelola ketersediaan produk, dan memastikan kelancaran operasional pameran."
+      ],
+      "docsCaptions": [
+        "Area Pameran Utama",
+        "Tim Eatzy"
+      ]
+    },
+    "moderatorFakul": {
+      "period": "Agustus 2025",
+      "activityTitle": "Moderator & Pembawa Acara",
+      "aboutHeading": "Tentang Pembicara Hari ke-2 PKKMB FMIPA",
+      "description": "Pembicara pada Hari ke-2 PKKMB FMIPA UNJ membawakan sesi motivasi yang berfokus menumbuhkan semangat berprestasi di kalangan mahasiswa baru. Perwakilan Mawapres (Mahasiswa Berprestasi) membagikan perjalanan akademik, pencapaian, dan pengalaman pribadi mereka untuk menginspirasi mahasiswa baru agar aktif mengejar keunggulan di bidang akademik maupun non-akademik. Sesi ini bertujuan memotivasi mahasiswa baru membangun kepercayaan diri, menetapkan tujuan yang jelas, dan memanfaatkan peluang selama masa perkuliahan di FMIPA UNJ.",
+      "jobdesk": [
+        "Memfasilitasi sesi sebagai Moderator bagi 1000+ mahasiswa baru, mengelola transisi pembicara termasuk pemaparan Mahasiswa Berprestasi bertema “Semangat Meraih Prestasi”, serta menjaga komunikasi profesional dan keterlibatan aktif peserta.",
+        "Mengoordinasikan agenda, mengatur pergantian pembicara, dan menjaga alur acara agar berjalan lancar serta berkesan bagi peserta.",
+        "Mendorong antusiasme dan partisipasi aktif melalui penyampaian pengumuman, sesi interaktif, dan pengelolaan sesi tanya jawab secara efektif."
+      ],
+      "galleryCaptions": [
+        "Diskusi Panggung Utama",
+        "Sesi Tanya Jawab Interaktif"
+      ]
+    },
+    "staffAhliCompas": {
+      "period": "Maret 2025 - Sekarang",
+      "activityTitle": "Kepala Staf Departemen Computer Academic & Science",
+      "aboutHeading": "Tentang BEMP Ilmu Komputer UNJ",
+      "description": "BEMP Ilmu Komputer UNJ (Badan Eksekutif Mahasiswa Program Studi Ilmu Komputer, Universitas Negeri Jakarta) adalah organisasi eksekutif mahasiswa resmi yang mewakili dan mengoordinasikan kegiatan mahasiswa di program studi Ilmu Komputer. Organisasi ini menjadi wadah pengembangan kepemimpinan, organisasi, dan komunikasi melalui inisiatif akademik, profesional, dan sosial, sekaligus menjadi jembatan antara mahasiswa, fakultas, dan institusi untuk mendukung perkembangan mahasiswa serta lingkungan akademik yang kolaboratif.",
+      "jobdesk": [
+        "Membimbing dan mendampingi staf muda dalam menjalankan program departemen agar memahami tanggung jawabnya serta berkontribusi efektif pada kegiatan seperti GEMASTIK, COMPARE, dan DECODE.",
+        "Melakukan riset dan menyusun sumber informasi akademik, termasuk linimasa terperinci, informasi lomba, dan konten edukasi yang mendukung partisipasi mahasiswa dalam pengembangan akademik.",
+        "Berkolaborasi dengan rekan tim dan mitra eksternal dalam mengelola lokakarya dan acara yang melibatkan 60+ peserta serta memperkuat jangkauan departemen melalui kemitraan dengan 12+ media partner."
+      ],
+      "galleryCaptions": [
+        "BEMP Ilmu Komputer UNJ 2025-2026",
+        "Departemen COMPAS 2025",
+        "BEMP Ilmu Komputer UNJ",
+        "BEMP Ilmu Komputer UNJ"
+      ]
+    },
+    "teacher": {
+      "period": "November 2023",
+      "activityTitle": "Pendidikan & Dampak Sosial",
+      "aboutHeading": "Tentang Aktivitas",
+      "description": "Kegiatan ini dilaksanakan sebagai bagian dari mata kuliah Olympism, di mana mahasiswa ditugaskan mengajar materi terkait Olympism kepada siswa SMK 44 Jakarta. Sesi ini mencakup penyampaian pembelajaran interaktif kepada kelas yang terdiri dari lebih dari 40 siswa, memfasilitasi diskusi nilai-nilai Olympism, serta menjawab pertanyaan siswa bukan hanya mengenai materi pelajaran melainkan juga tentang pendidikan tinggi, perguruan tinggi negeri, dan kehidupan akademik di Universitas Negeri Jakarta (UNJ). Untuk meningkatkan keterlibatan, kegiatan ini juga mencakup pembelajaran berbasis permainan dan sesi berbagi pengalaman guna memberikan wawasan akademik serta motivasi pendidikan bagi siswa.",
+      "jobdesk": [
+        "Mengajar kelas berjumlah 40+ siswa SMK mengenai prinsip-prinsip Olympism dengan penyampaian yang jelas dan menarik.",
+        "Memfasilitasi diskusi interaktif dengan menjawab pertanyaan siswa seputar materi pembelajaran maupun jalur masuk perguruan tinggi dan kehidupan perkuliahan.",
+        "Menyelenggarakan sesi pembelajaran berbasis permainan dengan memberikan penghargaan atas jawaban yang benar untuk mendorong partisipasi aktif dan antusiasme.",
+        "Berbagi pengalaman pribadi sebagai mahasiswa Ilmu Komputer dan menjawab pertanyaan siswa jurusan akuntansi yang ingin mengetahui lebih lanjut tentang program studi beserta tantangannya."
+      ],
+      "galleryCaptions": [
+        "Sesi Kelas Interaktif",
+        "Pendampingan Siswa",
+        "Dokumentasi Aktivitas"
+      ]
+    }
+  },
+  "projectDetails": {
+    "bkiTemplate": {
+      "badge": "Magang PT BKI • Proyek Data Analyst",
+      "period": "April 2026 - Sekarang",
+      "description": "Template deskripsi proyek data analyst selama magang di PT Biro Klasifikasi Indonesia (BKI). (Template / Siap diisi)",
+      "content": [
+        {
+          "title": "Data Understanding & Profiling",
+          "explanation": "Template bagian untuk menjelaskan proses eksplorasi data awal, pembersihan data (cleaning), atau analisis profil data di PT BKI. (Template / Siap diisi)"
+        },
+        {
+          "title": "Core Analysis & Insight Generation",
+          "explanation": "Template bagian untuk menjelaskan metode analisis, metrik/KPI kunci, serta temuan yang relevan bagi operasional atau keputusan bisnis. (Template / Siap diisi)"
+        },
+        {
+          "title": "Dashboard Visualization & Recommendations",
+          "explanation": "Template bagian untuk menampilkan visualisasi akhir, dashboard interaktif, atau rekomendasi strategis berdasarkan analisis data. (Template / Siap diisi)"
+        }
+      ]
+    },
+    "breastCancerPrediction": {
+      "badge": "Portofolio Machine Learning Engineer",
+      "period": "Juni 2026 - Juli 2026",
+      "description": "Membangun pipeline klasifikasi machine learning end-to-end untuk memprediksi kekambuhan kanker payudara menggunakan data klinis dari UCI Machine Learning Repository. Melakukan analisis data eksploratif, prapemrosesan, pengodean fitur, penyetelan hyperparameter, dan evaluasi model. Membandingkan Logistic Regression, Support Vector Machine (SVM), dan Random Forest menggunakan Stratified 5-Fold Cross Validation. Logistic Regression meraih performa keseluruhan terbaik berdasarkan evaluasi komposit yang menekankan recall untuk dukungan keputusan klinis.",
+      "content": [
+        {
+          "title": "Ringkasan Performa Model & Composite Score",
+          "explanation": "Grafik perbandingan performa menunjukkan semua metrik evaluasi model (Accuracy, Precision, Recall, F1-Score, dan ROC AUC) serta Composite Score (gabungan F1, AUC, Recall, dan CV F1) untuk Logistic Regression, SVM (Tuned), dan Random Forest (Tuned). Model Logistic Regression mencapai Composite Score tertinggi sebesar 0.5777, didorong oleh performa recall yang sangat baik untuk mendukung keputusan klinis."
+        },
+        {
+          "title": "Analisis Data Eksploratif & Prapemrosesan",
+          "explanation": "Proses analisis diawali dengan melakukan eksplorasi fitur-fitur klinis pasien, penanganan missing values, pengodean variabel kategori menggunakan One-Hot Encoding, serta penskalaan fitur numerik agar siap diproses oleh algoritma klasifikasi machine learning secara optimal."
+        },
+        {
+          "title": "Evaluasi Model & Penyetelan Hyperparameter",
+          "explanation": "Mengimplementasikan teknik Stratified 5-Fold Cross Validation untuk mengatasi ketidakseimbangan kelas pada dataset. Hyperparameter tuning dilakukan dengan GridSearchCV untuk memaksimalkan recall guna meminimalkan kesalahan deteksi (false negative) pada prediksi kekambuhan kanker payudara."
+        }
+      ]
+    },
+    "creditCardAnalysis": {
+      "badge": "Portofolio Data Analyst",
+      "period": "Desember 2025 - Januari 2026",
+      "description": "Proyek ini dikembangkan sebagai inisiatif portofolio komprehensif untuk mengasah kemampuan teknis dalam visualisasi data dan storytelling keuangan. Dengan menganalisis dataset lebih dari 5.000 nasabah dengan volume transaksi sebesar $22,3M, saya berhasil menggali wawasan penting mengenai segmentasi pelanggan dan utilisasi kredit. Melalui analisis ini, segmen 'Businessman' teridentifikasi sebagai pendorong utama pendapatan dengan rasio utilisasi sebesar 27,5%, menunjukkan pemanfaatan dashboard interaktif untuk mengoptimalkan pendapatan dan memitigasi risiko kredit secara efektif.",
+      "content": [
+        {
+          "title": "Ringkasan Analisis Nasabah per Negara Bagian",
+          "explanation": "Dashboard utama ini menyajikan KPI kritis perusahaan, mencakup total 5.054 nasabah dengan volume transaksi akumulatif sebesar $22,31M. Analisis ini memberikan gambaran instan mengenai kesehatan finansial, di mana pendapatan bunga (Interest Earned) mencapai $3,89M dan rasio utilisasi kredit berada di angka sehat 27,5%."
+        },
+        {
+          "title": "Pendorong Pendapatan Berdasarkan Segmen",
+          "explanation": "Analisis performa berdasarkan profesi menunjukkan bahwa segmen 'Businessman' merupakan kontributor utama terhadap volume transaksi. Meskipun segmen 'Self-employed' memiliki biaya akuisisi (Cost Acquisition) yang kompetitif, segmen 'Businessman' secara konsisten menunjukkan aktivitas transaksi tertinggi."
+        },
+        {
+          "title": "Profil Risiko & Tunggakan Nasabah",
+          "explanation": "Melalui pemetaan profil risiko, ditemukan 317 akun dalam status delinquent (tunggakan). Visualisasi heatmap per negara bagian membantu mengidentifikasi wilayah geografis dengan tingkat gagal bayar tertinggi, memungkinkan intervensi yang lebih tertarget."
+        },
+        {
+          "title": "Analisis Demografi & Perilaku",
+          "explanation": "Berdasarkan status perkawinan, kelompok 'Married' mendominasi basis nasabah. Analisis perilaku belanja menunjukkan bahwa kategori 'Bills', 'Entertainment', dan 'Fuel' adalah tiga pengeluaran terbesar pelanggan, memberikan wawasan berharga untuk perancangan program loyalitas."
+        },
+        {
+          "title": "Profil Risiko & Tunggakan Nasabah",
+          "explanation": "Melalui pemetaan profil risiko, ditemukan 317 akun dalam status delinquent (tunggakan). Visualisasi heatmap per negara bagian membantu mengidentifikasi wilayah geografis dengan tingkat gagal bayar tertinggi, memungkinkan intervensi yang lebih tertarget."
+        },
+        {
+          "title": "Analisis Demografi & Perilaku",
+          "explanation": "Berdasarkan status perkawinan, kelompok 'Married' mendominasi basis nasabah. Analisis perilaku belanja menunjukkan bahwa kategori 'Bills', 'Entertainment', dan 'Fuel' adalah tiga pengeluaran terbesar pelanggan, memberikan wawasan berharga untuk perancangan program loyalitas."
+        }
+      ]
+    },
+    "dtastyum": {
+      "badge": "Proyek Pengembangan Web",
+      "period": "November 2025 - Desember 2025",
+      "description": "Dtastyum adalah platform web berbasis kuliner yang dirancang untuk memberikan pengalaman mengeksplorasi resep makanan secara interaktif. Proyek ini dibangun untuk mengasah kemampuan saya dalam mengintegrasikan frontend yang responsif dengan fungsionalitas pencarian data resep secara dinamis.",
+      "content": [
+        {
+          "title": "Desain Antarmuka & Pengalaman Pengguna",
+          "explanation": "Fokus utama pada tahap ini adalah menciptakan UI yang bersih dan menggugah selera. Menggunakan Tailwind CSS, saya membangun layout yang sepenuhnya responsif, memastikan pengguna mendapatkan pengalaman terbaik baik melalui perangkat desktop maupun mobile."
+        },
+        {
+          "title": "Pencarian & Penyaringan Resep Dinamis",
+          "explanation": "Saya mengimplementasikan fitur pencarian dinamis yang memungkinkan pengguna memfilter resep berdasarkan kategori atau bahan makanan. Komponen React digunakan untuk mengelola state pencarian secara efisien tanpa perlu memuat ulang halaman."
+        },
+        {
+          "title": "Arsitektur Berbasis Komponen",
+          "explanation": "Website ini dibangun dengan arsitektur berbasis komponen untuk memudahkan pemeliharaan kode. Setiap elemen seperti Navbar, Card Resep, dan Footer dipisahkan menjadi modul yang dapat digunakan kembali (reusable components)."
+        }
+      ]
+    },
+    "eatzy": {
+      "badge": "Proyek Kewirausahaan & Web",
+      "period": "September 2025 - November 2025",
+      "description": "Eatzy merupakan sebuah inisiatif kewirausahaan yang menggabungkan solusi teknologi dengan kebutuhan kuliner. Proyek ini tidak hanya berfokus pada pengembangan website sebagai platform pemasaran, tetapi juga mencakup strategi model bisnis, analisis target pasar, dan manajemen operasional untuk menciptakan ekosistem layanan makanan yang berkelanjutan.",
+      "content": [
+        {
+          "title": "Model Bisnis & Strategi",
+          "explanation": "Sebelum masuk ke tahap koding, saya merancang Business Model Canvas (BMC) untuk menentukan value proposition Eatzy. Saya menganalisis segmentasi pelanggan dan arus pendapatan guna memastikan proyek ini memiliki kelayakan bisnis yang kuat di sektor kuliner."
+        },
+        {
+          "title": "Pengembangan Frontend Modern",
+          "explanation": "Platform web Eatzy dibangun menggunakan React.js untuk menciptakan antarmuka yang dinamis. Saya menerapkan fitur filter kategori makanan dan sistem keranjang belanja (cart) sederhana untuk mendemonstrasikan alur transaksi pengguna secara digital."
+        },
+        {
+          "title": "Branding & Desain UI Responsif",
+          "explanation": "Menggunakan perpaduan warna merah dan putih untuk memicu nafsu makan, saya mendesain antarmuka yang fokus pada visual produk. Setiap elemen responsif memastikan pelanggan dapat memesan atau melihat menu dengan nyaman melalui smartphone."
+        }
+      ]
+    },
+    "marketBasket": {
+      "badge": "Portofolio Data Analyst",
+      "period": "Januari 2026",
+      "description": "Proyek ini menggunakan algoritma Apriori untuk mengidentifikasi pola hubungan antar produk dalam transaksi ritel. Analisis ini membantu menentukan strategi bundling produk dan optimalisasi tata letak barang guna meningkatkan volume penjualan melalui insight pola belanja pelanggan.",
+      "content": [
+        {
+          "title": "Analisis Data Eksploratif (EDA)",
+          "explanation": "Proses dimulai dengan eksplorasi data transaksi untuk melihat produk yang paling populer (top items) dan tren frekuensi belanja. Insight ini krusial untuk memvalidasi data sebelum menjalankan algoritma asosiasi."
+        },
+        {
+          "title": "Penemuan Aturan Asosiasi",
+          "explanation": "Mengimplementasikan algoritma Apriori untuk mengekstrak aturan asosiasi. Saya berfokus pada metrik Support, Confidence, dan Lift untuk menemukan pasangan produk yang memiliki korelasi belanja yang kuat dan signifikan."
+        },
+        {
+          "title": "Visualisasi Pola & Strategi Bisnis",
+          "explanation": "Hasil akhir divisualisasikan untuk memberikan rekomendasi konkret bagi bisnis, seperti penempatan produk pendamping secara berdekatan atau pembuatan paket hemat (bundling) berdasarkan item yang sering dibeli bersamaan."
+        }
+      ]
+    },
+    "retailSales": {
+      "badge": "Portofolio Data Analyst",
+      "period": "Oktober 2025 - Desember 2025",
+      "description": "Proyek ini bertujuan untuk menganalisis performa penjualan historis pada sektor ritel guna mengidentifikasi tren musiman, produk unggulan, dan efektivitas strategi penetapan harga. Analisis ini memberikan landasan data untuk perencanaan inventaris dan target penjualan di periode mendatang.",
+      "content": [
+        {
+          "title": "Analisis Tren Penjualan & Musiman",
+          "explanation": "Saya melakukan analisis deret waktu (time-series) untuk memetakan fluktuasi penjualan harian dan bulanan. Tahap ini berhasil mengidentifikasi lonjakan signifikan pada akhir pekan dan periode libur nasional yang memerlukan manajemen stok lebih intensif."
+        },
+        {
+          "title": "Matriks Performa Produk",
+          "explanation": "Melalui segmentasi produk, saya mengategorikan item berdasarkan volume penjualan dan profitabilitas. Hasilnya menunjukkan distribusi produk 'Star' yang menyumbang persentase margin terbesar bagi perusahaan."
+        },
+        {
+          "title": "Dashboard Eksekutif Ritel",
+          "explanation": "Tahap akhir mencakup pengembangan dashboard interaktif di Looker Studio yang merangkum metrik utama (Revenue, MoM Growth, Avg Transaction Value) untuk memudahkan stakeholder mengambil keputusan strategis secara cepat."
+        },
+        {
+          "title": "Matriks Performa Produk",
+          "explanation": "Melalui segmentasi produk, saya mengategorikan item berdasarkan volume penjualan dan profitabilitas. Hasilnya menunjukkan distribusi produk 'Star' yang menyumbang persentase margin terbesar bagi perusahaan."
+        },
+        {
+          "title": "Dashboard Eksekutif Ritel",
+          "explanation": "Tahap akhir mencakup pengembangan dashboard interaktif di Looker Studio yang merangkum metrik utama (Revenue, MoM Growth, Avg Transaction Value) untuk memudahkan stakeholder mengambil keputusan strategis secara cepat."
+        }
+      ]
+    },
+    "supermarketSales": {
+      "badge": "Portofolio Data Analyst",
+      "period": "Oktober 2025 - Desember 2025",
+      "description": "Proyek ini bertujuan untuk menganalisis data penjualan supermarket di berbagai cabang guna mengevaluasi performa operasional. Analisis mencakup tren pendapatan harian, distribusi profit antar kategori produk, serta korelasi antara rating layanan dengan loyalitas pelanggan untuk memberikan insight bagi manajemen dalam pengambilan keputusan strategis.",
+      "content": [
+        {
+          "title": "Analisis Deskriptif & Performa Cabang",
+          "explanation": "Tahap awal difokuskan pada perbandingan performa antar cabang supermarket. Saya mengidentifikasi cabang dengan volume transaksi tertinggi dan menganalisis metode pembayaran yang paling disukai oleh pelanggan untuk mengoptimalkan operasional kasir."
+        },
+        {
+          "title": "Wawasan Lini Produk & Margin",
+          "explanation": "Melalui visualisasi data, saya membedah kontribusi laba kotor (gross income) dari setiap lini produk. Hasilnya menunjukkan lini produk mana yang memiliki margin keuntungan terbesar meskipun volume penjualannya mungkin tidak setinggi kategori kebutuhan pokok."
+        },
+        {
+          "title": "Analisis Kepuasan & Rating Pelanggan",
+          "explanation": "Saya menganalisis distribusi rating yang diberikan pelanggan berdasarkan jenis member dan gender. Insight ini membantu tim manajemen memahami faktor-faktor yang memengaruhi kepuasan pelanggan di setiap cabang untuk meningkatkan standar layanan."
+        },
+        {
+          "title": "Wawasan Lini Produk & Margin",
+          "explanation": "Melalui visualisasi data, saya membedah kontribusi laba kotor (gross income) dari setiap lini produk. Hasilnya menunjukkan lini produk mana yang memiliki margin keuntungan terbesar meskipun volume penjualannya mungkin tidak setinggi kategori kebutuhan pokok."
+        },
+        {
+          "title": "Analisis Kepuasan & Rating Pelanggan",
+          "explanation": "Saya menganalisis distribusi rating yang diberikan pelanggan berdasarkan jenis member dan gender. Insight ini membantu tim manajemen memahami faktor-faktor yang memengaruhi kepuasan pelanggan di setiap cabang untuk meningkatkan standar layanan."
+        }
+      ]
+    },
+    "userRetention": {
+      "badge": "Portofolio Data Analyst",
+      "period": "Desember 2025 - Januari 2026",
+      "description": "Proyek ini berfokus pada analisis loyalitas pelanggan melalui teknik Cohort Analysis. Dengan melacak perilaku kelompok pengguna dari waktu ke waktu, saya mengidentifikasi titik kritis di mana pengguna berhenti menggunakan layanan (churn) dan memberikan rekomendasi strategis untuk meningkatkan Customer Lifetime Value (CLV).",
+      "content": [
+        {
+          "title": "Persiapan & Pembersihan Data",
+          "explanation": "Langkah awal melibatkan pengolahan data transaksi mentah menjadi format time-series. Saya melakukan pembersihan data untuk memastikan setiap transaksi memiliki User ID dan Timestamp yang valid guna pembentukan kelompok cohort yang akurat."
+        },
+        {
+          "title": "Heatmap Analisis Kohort",
+          "explanation": "Saya membangun matriks retensi berbasis bulanan menggunakan Python. Visualisasi heatmap ini menunjukkan persentase pengguna yang kembali bertransaksi setelah bulan pertama mereka bergabung, membantu mendeteksi penurunan retensi pada periode tertentu."
+        },
+        {
+          "title": "Rekomendasi Strategis",
+          "explanation": "Berdasarkan pola yang ditemukan, saya merumuskan strategi intervensi untuk segmen pengguna dengan tingkat churn tinggi. Hasil analisis ini divisualisasikan melalui dashboard interaktif untuk membantu tim produk memantau kesehatan basis pengguna secara real-time."
+        }
+      ]
+    },
+    "workwell": {
+      "badge": "Portofolio Fullstack Web Developer",
+      "period": "Mei 2026 - Juli 2026",
+      "description": "Aplikasi web modern yang membantu karyawan menjaga kesehatan fisik dan mental melalui pelacakan kesejahteraan, pengingat kebiasaan sehat, dashboard interaktif, dan sumber edukasi. Dikembangkan menggunakan pendekatan Design Thinking yang berpusat pada pengguna dengan fokus pada SDG 3 (Kesehatan yang Baik dan Kesejahteraan).",
+      "content": [
+        {
+          "title": "Dashboard Kesejahteraan Personal",
+          "explanation": "Dashboard interaktif utama menyediakan ringkasan harian mengenai kesehatan fisik dan mental pengguna. Menampilkan visualisasi pelacakan hidrasi, durasi screen time, aktivitas fisik, serta tingkat stres harian secara real-time guna membantu karyawan membangun kebiasaan hidup sehat di lingkungan kerja."
+        },
+        {
+          "title": "Kebiasaan Cerdas & Pengingat",
+          "explanation": "Fitur pengingat berkala untuk melakukan peregangan fisik (stretching) mata dan otot demi meminimalkan kelelahan kerja akibat duduk terlalu lama. Pengingat ini dirancang berdasarkan Design Thinking agar tidak mengganggu fokus kerja namun tetap efektif menjaga kebugaran tubuh."
+        },
+        {
+          "title": "Sumber Edukasi & Analitik",
+          "explanation": "Menyediakan modul edukasi kesehatan digital serta analitik tren jangka panjang untuk melihat pola produktivitas dan kesejahteraan individu. Membantu perusahaan dalam merancang program wellness yang lebih tepat sasaran bagi kesejahteraan karyawan."
+        }
+      ]
+    }
+  }
+}

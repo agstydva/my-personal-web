@@ -1,10 +1,12 @@
 import React, { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
 
 const Aflaiesec = () => {
     const navigate = useNavigate();
+    const { t } = useTranslation();
 
     useEffect(() => {
         window.scrollTo(0, 0);
@@ -35,6 +37,10 @@ const Aflaiesec = () => {
             { src: "/images/aflaiesec5.jpeg", size: "wide", caption: "AIESEC in UNJ" },
         ]
     };
+
+    const jobdeskItems = t('volunteerDetails.aflaiesec.jobdesk', { returnObjects: true });
+    const jobdeskList = Array.isArray(jobdeskItems) ? jobdeskItems : orgData.jobdesk;
+    const galleryCaptions = t('volunteerDetails.aflaiesec.galleryCaptions', { returnObjects: true });
 
     return (
         <div className="min-h-screen w-full bg-[#f8fafc] dark:bg-slate-950 flex flex-col overflow-x-hidden font-sans transition-colors duration-300">
@@ -75,7 +81,7 @@ const Aflaiesec = () => {
                             <h1 className="text-5xl md:text-7xl font-black text-slate-900 dark:text-slate-50 mb-2 tracking-tighter hover:text-blue-600 dark:hover:text-indigo-400 transition-colors duration-500">
                                 {orgData.title}
                             </h1>
-                            <p className="text-blue-600 dark:text-indigo-400 font-bold text-xl uppercase tracking-widest">{orgData.activityTitle}</p>
+                            <p className="text-blue-600 dark:text-indigo-400 font-bold text-xl uppercase tracking-widest">{t('volunteerDetails.aflaiesec.activityTitle')}</p>
                         </div>
                     </div>
                     
@@ -84,7 +90,7 @@ const Aflaiesec = () => {
                             <svg className="w-5 h-5 text-blue-500 dark:text-indigo-400 transition-transform group-hover:bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                             </svg>
-                            <span className="group-hover:text-slate-800 dark:group-hover:text-slate-200 transition-colors">{orgData.period}</span>
+                            <span className="group-hover:text-slate-800 dark:group-hover:text-slate-200 transition-colors">{t('volunteerDetails.aflaiesec.period')}</span>
                         </div>
                     </div>
                 </header>
@@ -94,10 +100,10 @@ const Aflaiesec = () => {
                     <div className="max-w-4xl">
                         <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-50 mb-6 tracking-tight flex items-center gap-3">
                             <span className="w-2 h-8 bg-blue-600 rounded-full"></span>
-                            About AIESEC
+                            {t('volunteerDetails.aflaiesec.aboutHeading')}
                         </h2>
                         <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-lg text-justify border-l-4 border-blue-500 pl-8 pr-8 py-8 italic bg-white dark:bg-slate-900 rounded-r-3xl shadow-sm dark:shadow-none w-full">
-                          "{orgData.description}"
+                          "{t('volunteerDetails.aflaiesec.description')}"
                         </p>
                     </div>
                 </section>
@@ -107,7 +113,7 @@ const Aflaiesec = () => {
                     {/* GALLERY */}
                     <div className="lg:col-span-7 space-y-8">
                         <div className="flex items-center gap-4 mb-4">
-                            <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-50 italic tracking-tight">Activities Gallery</h2>
+                            <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-50 italic tracking-tight">{t('detailCommon.activitiesGallery')}</h2>
                             <span className="flex-grow h-[1px] bg-slate-200 dark:bg-slate-800"></span>
                         </div>
                         <div className="grid grid-cols-2 gap-4">
@@ -122,7 +128,7 @@ const Aflaiesec = () => {
                                             onError={(e) => {e.target.src="https://via.placeholder.com/800x450/EEF2FF/2563EB?text=AIESEC+Documentation"}}
                                         />
                                         <div className="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end p-8">
-                                            <p className="text-white text-sm font-black uppercase tracking-[0.2em]">{img.caption}</p>
+                                            <p className="text-white text-sm font-black uppercase tracking-[0.2em]">{Array.isArray(galleryCaptions) ? galleryCaptions[index] || img.caption : img.caption}</p>
                                         </div>
                                     </div>
                                 );
@@ -137,11 +143,11 @@ const Aflaiesec = () => {
                             <div className="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-full -mr-16 -mt-16 blur-2xl transition-all duration-700 group-hover:bg-blue-500/30 group-hover:scale-150"></div>
                             
                             <h2 className="text-2xl font-bold mb-8 relative z-10 transition-colors group-hover:text-blue-400 uppercase tracking-tight italic">
-                                Activities
+                                {t('detailCommon.activities')}
                             </h2>
                             
                             <ul className="space-y-6 relative z-10">
-                                {orgData.jobdesk.map((task, index) => (
+                                {jobdeskList.map((task, index) => (
                                     <li key={index} className="flex items-start gap-4 group/item">
                                         <div className="mt-1.5 w-6 h-6 bg-blue-600 rounded-full flex-shrink-0 flex items-center justify-center shadow-lg transition-all duration-300 group-hover/item:bg-white group-hover/item:scale-110 group-hover/item:shadow-blue-500/50">
                                             <svg className="w-3.5 h-3.5 text-white transition-colors duration-300 group-hover/item:text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">

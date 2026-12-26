@@ -1,7 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation, Trans } from 'react-i18next';
 
 const UnderConstruction = () => {
+  const { t } = useTranslation();
   return (
     <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-gray-50 dark:bg-slate-950 px-4 transition-colors duration-300">
       
@@ -16,19 +18,25 @@ const UnderConstruction = () => {
 
         {/* Teks Maaf */}
         <h2 className="text-2xl font-bold text-gray-900 dark:text-slate-50 mb-2">
-          Halaman Sedang Dibuat
+          {t('underConstruction.title')}
         </h2>
         
         <p className="text-gray-600 dark:text-slate-300 mb-8 leading-relaxed">
-          Mohon maaf, halaman ini masih dalam tahap pengembangan oleh <strong className="dark:text-slate-100">Agastya Dava</strong>. Silakan kembali lagi nanti atau <strong className="dark:text-slate-100">jika ingin melihat bisa di Linkedin!</strong>
+          <Trans
+            i18nKey="underConstruction.message"
+            components={{
+              author: <strong className="dark:text-slate-100" />,
+              note: <strong className="dark:text-slate-100" />
+            }}
+          />
         </p>
 
         {/* Tombol Back */}
         <Link 
           to="/" 
-          className="inline-flex w-full items-center justify-center rounded-lg bg-gray-900 dark:bg-slate-700 px-5 py-3 text-sm font-medium text-white! transition-colors hover:bg-gray-700 dark:hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2"
+          className="inline-flex w-full items-center justify-center rounded-lg bg-gray-900 dark:bg-slate-700 px-5 py-3 text-sm font-medium text-white! whitespace-nowrap transition-colors hover:bg-gray-700 dark:hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2"
         >
-          Kembali ke Dashboard
+          {t('buttons.backToDashboard')}
         </Link>
 
       </div>

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation, Trans } from 'react-i18next';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import ProjectExperience from '../components/ProjectExperience';
@@ -40,6 +41,7 @@ const skillData = [
 
 const educationData = [
     {
+        key: 'unj',
         institution: 'Universitas Negeri Jakarta',
         degree: "Bachelor's degree, Computer Science",
         address: 'Jl. Rawamangun Muka, RT.11/RW.14, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur',
@@ -47,6 +49,7 @@ const educationData = [
         imageSrc: '/images/unj.jpeg'
     },
     {
+        key: 'smk',
         institution: 'SMK Mitra Industri MM2100',
         degree: 'Vocational High School Student, Industrial Electrical Engineering',
         address: 'Kawasan Industri MM2100, Jl. Kalimantan Blok DD 1-1, Cikarang Barat, Jawa Barat',
@@ -55,7 +58,7 @@ const educationData = [
     },
 ];
 
-const EducationCard = ({ institution, degree, address, websiteUrl, imageSrc }) => (
+const EducationCard = ({ institution, degree, address, websiteUrl, imageSrc, visitLabel }) => (
 
     <div className="group flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-10 mb-10 md:mb-16 w-full max-w-5xl p-5 md:p-8 rounded-3xl transition-all duration-500 hover:bg-white/[0.03] border border-transparent hover:border-indigo-500/20">
 
@@ -89,10 +92,10 @@ const EducationCard = ({ institution, degree, address, websiteUrl, imageSrc }) =
                 href={websiteUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2 md:px-6 md:py-2.5 bg-white text-black hover:bg-indigo-500 hover:text-white dark:bg-slate-800 dark:text-slate-100! dark:hover:bg-indigo-600 dark:hover:text-white! rounded-full text-xs md:text-sm font-bold transition-all duration-300"
+                className="inline-flex items-center gap-2 px-5 py-2 md:px-6 md:py-2.5 bg-white text-black hover:bg-indigo-500 hover:text-white dark:bg-slate-800 dark:text-slate-100! dark:hover:bg-indigo-600 dark:hover:text-white! rounded-full text-xs md:text-sm font-bold whitespace-nowrap transition-all duration-300"
             >
-                Visit Institution
-                <svg className="w-3 h-3 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                {visitLabel}
+                <svg className="w-3 h-3 md:w-4 md:h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
             </a>
@@ -137,7 +140,7 @@ const workingExperienceData = [
     }
 ];
 
-const WorkingExperienceCard = ({ exp }) => (
+const WorkingExperienceCard = ({ exp, role, period, description, viewLabel }) => (
     <div className="group bg-white dark:bg-slate-900 rounded-xl shadow-xl dark:shadow-none overflow-hidden border border-gray-200 dark:border-slate-800 w-full max-w-5xl mx-auto transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:border-indigo-300 dark:hover:border-indigo-500/50">
         <div className="flex flex-col lg:flex-row">
             <div className="w-full lg:w-1/2 h-48 lg:h-auto flex-shrink-0 overflow-hidden relative">
@@ -165,19 +168,19 @@ const WorkingExperienceCard = ({ exp }) => (
                         </h3>
                     </div>
 
-                    <p className="text-md md:text-lg font-semibold text-gray-700 dark:text-indigo-400 mb-1">{exp.role}</p>
-                    <p className="text-xs md:text-sm text-gray-500 dark:text-slate-400 mb-3 md:mb-4">{exp.period}</p>
+                    <p className="text-md md:text-lg font-semibold text-gray-700 dark:text-indigo-400 mb-1">{role}</p>
+                    <p className="text-xs md:text-sm text-gray-500 dark:text-slate-400 mb-3 md:mb-4">{period}</p>
 
                     <p className="text-gray-600 dark:text-slate-300 text-xs md:text-sm leading-relaxed">
-                        {exp.description}
+                        {description}
                     </p>
                 </div>
 
                 <Link
                     to={exp.disabled ? '/under-construction' : exp.path}
-                    className="mt-6 self-start inline-flex items-center justify-center w-full md:w-auto py-2.5 px-8 bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+                    className="mt-6 self-start inline-flex items-center justify-center w-full md:w-auto py-2.5 px-8 bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md whitespace-nowrap transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
                 >
-                    View Working Experience
+                    {viewLabel}
                 </Link>
             </div>
         </div>
@@ -185,6 +188,7 @@ const WorkingExperienceCard = ({ exp }) => (
 );
 
 const Dashboard = () => {
+    const { t } = useTranslation();
     const greetings = [
         "Hi There!",
         "Halo!",
@@ -311,36 +315,42 @@ const Dashboard = () => {
                                     {greetings[currentGreetingIndex]}
                                 </span>
                             </div>
-                            <span className="block text-gray-900 dark:text-slate-50 mt-4 text-3xl md:text-5xl">I'm Dava,</span>
+                            <span className="block text-gray-900 dark:text-slate-50 mt-4 text-3xl md:text-5xl">{t('hero.introName')}</span>
 
-                            <div className="inline-block">
+                            <div className="inline-block max-w-full">
                                 <span className="block text-indigo-600 dark:text-indigo-400 mt-4 animate-typing text-2xl md:text-4xl">
-                                    Computer Science Student
+                                    {t('hero.role')}
                                 </span>
                             </div>
                         </h1>
 
                         <p className="mb-6 text-lg leading-relaxed text-gray-600 dark:text-slate-300 mt-6">
-                            A Computer Science student at <span className="font-semibold text-gray-800 dark:text-slate-100">Universitas Negeri Jakarta</span> with strong interests in <span className="font-semibold text-gray-800 dark:text-slate-100">Data Analyst, Fullstack Development, Business Analyst, and Industrial Digitalization & Automation</span>, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions.
+                            <Trans
+                                i18nKey="hero.bio"
+                                components={{
+                                    uni: <span className="font-semibold text-gray-800 dark:text-slate-100" />,
+                                    interests: <span className="font-semibold text-gray-800 dark:text-slate-100" />
+                                }}
+                            />
                         </p>
 
                         <div className="mt-10 flex flex-wrap justify-center md:justify-start gap-4">
                             <a
                                 href="/CV_For_Web_Agastya_Dava_Nurrahman.pdf"
                                 download
-                                className="flex items-center gap-2 bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100! border border-gray-200 dark:border-slate-800 px-6 py-3 rounded-xl font-bold text-sm shadow-md dark:shadow-none hover:border-indigo-500 hover:text-indigo-600 dark:hover:border-indigo-500 dark:hover:text-indigo-400! hover:-translate-y-1 transition-all duration-300"
+                                className="flex items-center gap-2 bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100! border border-gray-200 dark:border-slate-800 px-6 py-3 rounded-xl font-bold text-sm whitespace-nowrap shadow-md dark:shadow-none hover:border-indigo-500 hover:text-indigo-600 dark:hover:border-indigo-500 dark:hover:text-indigo-400! hover:-translate-y-1 transition-all duration-300"
                             >
-                                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a2 2 0 002 2h12a2 2 0 002-2v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
-                                Download Resume
+                                <svg className="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a2 2 0 002 2h12a2 2 0 002-2v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+                                {t('buttons.downloadResume')}
                             </a>
 
                             <a
                                 href="/Portfolio_Agastya_Dava_Nurrahman.pdf"
                                 download
-                                className="flex items-center gap-2 bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100! border border-gray-200 dark:border-slate-800 px-6 py-3 rounded-xl font-bold text-sm shadow-md dark:shadow-none hover:border-indigo-500 hover:text-indigo-600 dark:hover:border-indigo-500 dark:hover:text-indigo-400! hover:-translate-y-1 transition-all duration-300"
+                                className="flex items-center gap-2 bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100! border border-gray-200 dark:border-slate-800 px-6 py-3 rounded-xl font-bold text-sm whitespace-nowrap shadow-md dark:shadow-none hover:border-indigo-500 hover:text-indigo-600 dark:hover:border-indigo-500 dark:hover:text-indigo-400! hover:-translate-y-1 transition-all duration-300"
                             >
-                                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
-                                Download Portfolio
+                                <svg className="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                                {t('buttons.downloadPortfolio')}
                             </a>
                         </div>
 
@@ -387,10 +397,10 @@ const Dashboard = () => {
                     <ScrollReveal animation="fade-up" duration={800}>
                         <div className="flex flex-col items-center justify-center gap-3">
                             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center">
-                                Tech Stack
+                                {t('sections.skills.title')}
                             </h2>
                             <p className="text-slate-500 dark:text-slate-400 font-medium max-w-6xl mx-auto mb-12 leading-relaxed text-sm sm:text-base text-center">
-                                Tools I Frequently Use.
+                                {t('sections.skills.subtitle')}
                             </p>
                         </div>
                     </ScrollReveal>
@@ -434,17 +444,23 @@ const Dashboard = () => {
                     <ScrollReveal animation="fade-up" duration={800}>
                         <div className="flex flex-col items-center justify-center gap-3">
                             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center">
-                                Working Experience
+                                {t('sections.work.title')}
                             </h2>
                             <p className="text-slate-500 dark:text-slate-400 font-medium max-w-3xl mx-auto mb-12 leading-relaxed text-sm sm:text-base text-center">
-                                Summary of internship and work experiences that contributed to the development of practical skills, professionalism, and teamwork.
+                                {t('sections.work.subtitle')}
                             </p>
                         </div>
                     </ScrollReveal>
 
                     {workingExperienceData.map((exp, index) => (
                         <ScrollReveal key={exp.id} animation="fade-up" delay={index * 200} duration={1000} className="w-full mb-8 last:mb-0">
-                            <WorkingExperienceCard exp={exp} />
+                            <WorkingExperienceCard
+                                exp={exp}
+                                role={t(`work.${exp.id}.role`, { defaultValue: exp.role })}
+                                period={t(`work.${exp.id}.period`, { defaultValue: exp.period })}
+                                description={t(`work.${exp.id}.description`, { defaultValue: exp.description })}
+                                viewLabel={t('buttons.viewWorkingExperience')}
+                            />
                         </ScrollReveal>
                     ))}
                 </section>
@@ -464,11 +480,18 @@ const Dashboard = () => {
 
                 <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-12 lg:px-24 flex flex-col items-center">
                     <ScrollReveal animation="fade-up" duration={800}>
-                        <h2 className="text-4xl font-bold text-white mb-16 text-center">Education</h2>
+                        <h2 className="text-4xl font-bold text-white mb-16 text-center">{t('sections.education.title')}</h2>
                     </ScrollReveal>
                     {educationData.map((edu, index) => (
                         <ScrollReveal key={index} animation="fade-up" delay={index * 200} duration={1000} className="w-full flex justify-center">
-                            <EducationCard institution={edu.institution} degree={edu.degree} address={edu.address} websiteUrl={edu.websiteUrl} imageSrc={edu.imageSrc} />
+                            <EducationCard
+                                institution={edu.institution}
+                                degree={t(`education.${edu.key}.degree`, { defaultValue: edu.degree })}
+                                address={edu.address}
+                                websiteUrl={edu.websiteUrl}
+                                imageSrc={edu.imageSrc}
+                                visitLabel={t('buttons.visitInstitution')}
+                            />
                         </ScrollReveal>
                     ))}
                 </div>

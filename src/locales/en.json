@@ -1,0 +1,720 @@
+{
+  "nav": {
+    "home": "Home",
+    "skills": "Skills",
+    "work": "Work",
+    "projects": "Projects",
+    "education": "Education",
+    "organization": "Organization",
+    "selectLanguage": "Select language",
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "hero": {
+    "introName": "I'm Dava,",
+    "role": "Computer Science Student",
+    "bio": "A Computer Science student at <uni>Universitas Negeri Jakarta</uni> with strong interests in <interests>Data Analyst, Fullstack Development, Business Analyst, and Industrial Digitalization & Automation</interests>, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions."
+  },
+  "sections": {
+    "skills": {
+      "title": "Tech Stack",
+      "subtitle": "Tools I Frequently Use."
+    },
+    "work": {
+      "title": "Working Experience",
+      "subtitle": "Summary of internship and work experiences that contributed to the development of practical skills, professionalism, and teamwork."
+    },
+    "projects": {
+      "title": "Project Experience",
+      "subtitle": "An overview of academic and personal projects focused on applying concepts, solving problems, and delivering practical outcomes.",
+      "empty": "No projects available in the \"{{category}}\" category"
+    },
+    "certifications": {
+      "title": "Certifications & Technical Training",
+      "subtitle": "A collection of professional certifications and completed courses focused on developing technical and analytical skills."
+    },
+    "education": {
+      "title": "Education"
+    },
+    "organization": {
+      "title": "Organization, Committee, & Volunteer Experience",
+      "subtitle": "Summary of organizational, committee, and volunteer experiences focused on leadership growth and personal and professional development."
+    }
+  },
+  "projectFilters": {
+    "All": "All",
+    "Web Development": "Web Development",
+    "Data Science & Analyst": "Data Science & Analyst",
+    "Project Manager": "Project Manager",
+    "UI/UX Design": "UI/UX Design",
+    "Mobile App": "Mobile App",
+    "Machine Learning": "Machine Learning",
+    "Robotics": "Robotics"
+  },
+  "buttons": {
+    "downloadResume": "Download Resume",
+    "downloadPortfolio": "Download Portfolio",
+    "viewWorkingExperience": "View Working Experience",
+    "viewProject": "View Project",
+    "visitInstitution": "Visit Institution",
+    "viewActivities": "View Activities",
+    "getInTouch": "Get In Touch",
+    "backToDashboard": "Back to Dashboard",
+    "githubRepo": "GitHub Repo",
+    "fullReport": "Full Report",
+    "liveDemo": "Live Demo"
+  },
+  "footer": {
+    "bio": "Computer Science student at Universitas Negeri Jakarta. Passionate about Fullstack Development, Data Analysis, Industrial Digitalization & Automation, and creating meaningful digital experiences.",
+    "navigation": "Navigation",
+    "connectWithMe": "Connect With Me",
+    "links": {
+      "home": "Home",
+      "skills": "Skills",
+      "experience": "Experience",
+      "education": "Education",
+      "organization": "Organization"
+    }
+  },
+  "underConstruction": {
+    "title": "Page Under Construction",
+    "message": "Sorry, this page is still under development by <author>Agastya Dava</author>. Please check back later or <note>visit my LinkedIn to view more details!</note>"
+  },
+  "education": {
+    "unj": {
+      "degree": "Bachelor's degree, Computer Science"
+    },
+    "smk": {
+      "degree": "Vocational High School Student, Industrial Electrical Engineering"
+    }
+  },
+  "work": {
+    "3": {
+      "role": "Software Developer",
+      "period": "September 2026 - Present",
+      "description": "Interned at PT TACI (TD Automotive Compressor Indonesia) as a Fullstack Software Developer in the IT Division, developing and enhancing internal business applications and systems to support company operations and client requirements."
+    },
+    "2": {
+      "role": "IT Data Management",
+      "period": "April 2026 - August 2026",
+      "description": "Interned at PT Biro Klasifikasi Indonesia (Persero), an Indonesian state-owned company providing classification, inspection, testing, and certification services for maritime, offshore, and industrial sectors. Gained experience in Information Technology, with exposure to data management and data governance to support efficient and reliable operations."
+    },
+    "1": {
+      "role": "Assembly Engineer & Quality Control",
+      "period": "July 2020 - January 2021",
+      "description": "Interned at PT Yuju Indonesia, a plastic injection molding company in Cikarang, within the Assembly and Quality Control Department during 10th-11th grade of Vocational High School. Gained hands on experience in production processes, quality assurance, and operational efficiency."
+    }
+  },
+  "projects": {
+    "1": {
+      "roles": "Project Lead & Fullstack Web Developer",
+      "date": "October 2024 - December 2024",
+      "description": "A culinary web platform integrating a responsive frontend with interactive and dynamic food recipe search functionality."
+    },
+    "2": {
+      "roles": "Data Analyst",
+      "date": "November 2025 - December 2025",
+      "description": "A credit card transaction data analysis report and customer segmentation identifying spending patterns and credit utilization ratios."
+    },
+    "3": {
+      "roles": "Project Lead & Flutter Developer",
+      "date": "November 2024 - December 2024",
+      "description": "A mobile app for personal finance management and eco-friendly habit tracking, helping users log transactions and adopt a sustainable lifestyle."
+    },
+    "4": {
+      "roles": "Data Analyst",
+      "date": "December 2025 - January 2026",
+      "description": "An association rule analysis of retail transactions using the Apriori algorithm to discover product combination patterns and cross-selling strategies."
+    },
+    "5": {
+      "roles": "Project Lead & Web Developer",
+      "date": "October 2025 - December 2025",
+      "description": "A web-based Health Management Information System built to streamline electronic medical records, service scheduling, and patient data management."
+    },
+    "6": {
+      "roles": "Data Analyst",
+      "date": "November 2025 - December 2025",
+      "description": "A cohort and user retention analysis measuring monthly/daily active user engagement (MAU/DAU) and identifying key churn drivers."
+    },
+    "7": {
+      "roles": "Data Analyst",
+      "date": "October 2025 - November 2025",
+      "description": "An interactive data visualization dashboard tracking retail sales performance, revenue trends, product contributions, and key business regions."
+    },
+    "8": {
+      "roles": "Project Lead & Mobile App Developer",
+      "date": "December 2025 - January 2026",
+      "description": "A modern Android mobile app for movie recommendations and interactive watch party features built using Kotlin and Jetpack Compose."
+    },
+    "9": {
+      "roles": "UI/UX Designer",
+      "date": "November 2023",
+      "description": "A price comparison UI/UX design and app prototype crafted to help users discover the best budget deals across shopping platforms."
+    },
+    "10": {
+      "roles": "Data Analyst",
+      "date": "April 2026 - Present",
+      "description": "Data analysis and Data Governance project during internship at PT Biro Klasifikasi Indonesia (Persero). (Template / Ready to be filled)"
+    },
+    "11": {
+      "roles": "Data Analyst",
+      "date": "July 2025 - August 2025",
+      "description": "A business analytics dashboard evaluating supermarket product line performance, customer payment methods, and satisfaction ratings."
+    },
+    "12": {
+      "roles": "Project Lead & Entrepreneur",
+      "date": "September 2025 - February 2026",
+      "description": "A culinary business web platform and marketing initiative designed to support food business operations and growth."
+    },
+    "13": {
+      "roles": "UI/UX Designer",
+      "date": "October 2024 - November 2024",
+      "description": "A fresh grocery e-commerce UI/UX design and design system featuring intuitive checkout flows and consistent visual design."
+    },
+    "14": {
+      "roles": "Project Lead & Fullstack Web Developer",
+      "date": "April 2025 - July 2025",
+      "description": "A modern sports equipment e-commerce web platform featuring dynamic product catalogs, shopping cart management, and online transactions."
+    },
+    "15": {
+      "roles": "Data Analyst",
+      "date": "October 2024 - November 2024",
+      "description": "A data visualization dashboard tracking Covid-19 case trends across regions in Indonesia, recovery curves, and risk metrics."
+    },
+    "16": {
+      "roles": "Data Analyst",
+      "date": "January 2026 - February 2026",
+      "description": "A customer segmentation analysis utilizing K-Means clustering to group user profiles based on demographic and behavioral data."
+    },
+    "17": {
+      "roles": "Project Lead & Machine Learning",
+      "date": "June 2026 - July 2026",
+      "description": "An end-to-end machine learning pipeline predicting breast cancer recurrence risk based on clinical patient features and model evaluation."
+    },
+    "18": {
+      "roles": "Data Analyst",
+      "date": "April 2026 - Present",
+      "description": "Data profiling, data cleaning, and internal metrics visualization project during internship at PT Biro Klasifikasi Indonesia (Persero). (Template / Ready to be filled)"
+    },
+    "19": {
+      "roles": "Project Lead & Fullstack Web Developer",
+      "date": "April 2026 - July 2026",
+      "description": "A digital wellbeing and productivity web app featuring habit tracking, break reminders, and workload monitoring for employee wellness."
+    },
+    "20": {
+      "roles": "Web Developer",
+      "date": "April 2026 - July 2026",
+      "description": "An interactive documentation website for STEM projects supporting UN SDGs Goal 3 (Good Health) and Goal 4 (Quality Education)."
+    },
+    "21": {
+      "roles": "Fullstack Web Developer",
+      "date": "May 2026 - June 2026",
+      "description": "A digital citizen reporting web platform enabling residents to submit complaints and feedback regarding public infrastructure and community issues."
+    },
+    "22": {
+      "roles": "Fullstack Web Developer",
+      "date": "June 2026 - August 2026",
+      "description": "An interactive movie discovery and recommendation web platform displaying detailed movie information, user reviews, and ratings."
+    },
+    "23": {
+      "roles": "Data Analyst",
+      "date": "April 2026 - Present",
+      "description": "Dashboard reporting and operational data analytics visualization project during internship at PT Biro Klasifikasi Indonesia (Persero). (Template / Ready to be filled)"
+    }
+  },
+  "organizations": {
+    "cardHint": "Click the button below to see the full details of my contribution and activities in this role.",
+    "1": {
+      "role": "Head Staff Department Computer Academic & Science",
+      "period": "March 2025 - March 2026"
+    },
+    "2": {
+      "role": "Event Division Staff PKKMB FMIPA UNJ 2025",
+      "period": "June 2025 - September 2025"
+    },
+    "3": {
+      "role": "Moderator of PKKMB FMIPA 2025",
+      "period": "August 2025"
+    },
+    "4": {
+      "role": "Steering Committee Event Division PKKMB Ilmu Komputer 2025",
+      "period": "June 2025 - September 2025"
+    },
+    "5": {
+      "role": "Benchmarking BEMP Ilmu Komputer UNJ x HIMA Informatika ITERA",
+      "period": "October 2025"
+    },
+    "6": {
+      "role": "Steering Committee Event Division COMPARE 2025",
+      "period": "May 2025 - June 2025"
+    },
+    "7": {
+      "role": "MIPA Preneur Expo 2025",
+      "period": "September 2025"
+    },
+    "8": {
+      "role": "Benchmarking BEMP Ilmu Komputer UNJ x BEM Teknik Elektro UNJ",
+      "period": "July 2025"
+    },
+    "9": {
+      "role": "Event Division Staff Ilmu Komputer Gathering 2024",
+      "period": "November 2024 - December 2024"
+    },
+    "10": {
+      "role": "Vice Coordinator Event Division PKKMB Ilmu Komputer 2024",
+      "period": "June 2024 - September 2024"
+    },
+    "11": {
+      "role": "Delegate of AIESEC Future Leaders 2024",
+      "period": "April 2024 - August 2024"
+    },
+    "12": {
+      "role": "Sponsorship Division Staff Decode 2024",
+      "period": "August 2024 - September 2024"
+    },
+    "13": {
+      "role": "Master of Ceremonies PKKMB Ilmu Komputer 2024 Day 2",
+      "period": "August 2024"
+    },
+    "14": {
+      "role": "Master of Ceremonies PKKMB Ilmu Komputer 2024 Day 1",
+      "period": "August 2024"
+    },
+    "15": {
+      "role": "Public Relations & Design Division Staff Kabasta x Kabar Ilkomp 2024",
+      "period": "September 2024 - October 2024"
+    },
+    "16": {
+      "role": "MIPA EXPO 2024",
+      "period": "July 2024"
+    },
+    "17": {
+      "role": "Staff Department Computer Academic & Science",
+      "period": "March 2024 - March 2025"
+    },
+    "18": {
+      "role": "Sponsorship Division Staff Workshop UI/UX Design 2024",
+      "period": "June 2024 - July 2024"
+    },
+    "19": {
+      "role": "Event Division Staff Workshop COMPARE 2024",
+      "period": "May 2024 - June 2024"
+    },
+    "20": {
+      "role": "Vocational High School Teacher Volunteer",
+      "period": "November 2023"
+    }
+  },
+  "certificates": {
+    "1": "Data Science Fundamental",
+    "2": "Scientific Computing Python",
+    "3": "Structured Query Language (SQL)",
+    "4": "Data Analysis Fundamental",
+    "5": "UI/UX Design",
+    "6": "Responsive Web Design",
+    "7": "Internship Certificate",
+    "8": "Algorithms and Programming",
+    "9": "Introduction to Mandarin Language",
+    "10": "TOEIC English Test",
+    "11": "COMPAS Achievement",
+    "12": "Generative AI with Microsoft Azure"
+  },
+  "detailCommon": {
+    "workplaceGallery": "Workplace Gallery",
+    "experienceDescription": "Experience Description",
+    "keyResponsibilities": "Key Responsibilities",
+    "activities": "Activities",
+    "activitiesGallery": "Activities Gallery",
+    "eventDocumentation": "Event Documentation",
+    "documentation": "Documentation",
+    "organizationGallery": "Organization Gallery",
+    "teachingDocumentation": "Teaching Documentation",
+    "galleryActivity": "Gallery Activity",
+    "productCatalog": "Product Catalog Eatzy",
+    "contextAndMethodology": "Context & Methodology",
+    "projectContext": "Project Context",
+    "visionAndMethodology": "Vision & Methodology",
+    "detailedAnalysisBreakdowns": "Detailed Analysis Breakdowns",
+    "detailedFeatureBreakdowns": "Detailed Feature Breakdowns",
+    "keyFeaturesAndDevelopment": "Key Features & Development",
+    "projectMilestones": "Project Milestones"
+  },
+  "workDetails": {
+    "bki": {
+      "role": "Data Management & Governance Intern",
+      "period": "April 2026 - Present",
+      "description": "PT Biro Klasifikasi Indonesia (Persero) is the only national classification society in Indonesia. In this internship, I am part of the Data Management team, focusing on establishing and maintaining high-quality data standards. My work involves studying and implementing Data Governance frameworks, ensuring data integrity, and supporting the organization's digital transformation through structured data management practices.",
+      "jobdesk": [
+        "Studying and analyzing Data Governance and Data Management frameworks based on industry best practices to improve data quality and consistency.",
+        "Supporting the implementation of data policies and standards to ensure data security, privacy, and compliance across the organization.",
+        "Assisting in data profiling and cleansing activities to maintain the accuracy and reliability of the company's internal databases.",
+        "Collaborating with the IT and data teams to document data workflows and metadata for better traceability and operational efficiency.",
+        "Participating in regular data management audits to identify areas for improvement in the current data architecture and governance processes."
+      ]
+    },
+    "ptyuju": {
+      "role": "Assembly Engineer & Quality Control",
+      "period": "July 2020 - January 2021",
+      "description": "PT Yuju Indonesia is a plastic injection molding manufacturing company located in Cikarang. During my internship in Grade 10–11 of vocational high school (SMK), I was assigned to the Assembly and Quality Control departments, where I supported the assembly process and conducted product inspections to ensure that production outputs met established quality standards and operational requirements.",
+      "jobdesk": [
+        "Assembled precision components in accordance with Standard Operating Procedures (SOP), consistently producing 20+ boxes per day with 60+ components per box, supporting 100% achievement of daily production targets.",
+        "Conducted quality inspections (Quality Control) to ensure product compliance with manufacturing standards, identifying and segregating non-conforming items to reduce defect rates and improve overall product quality.",
+        "Coordinated the handover of assembled products to subsequent manufacturing processes, ensuring accuracy, traceability, and alignment with production schedules to maintain line efficiency.",
+        "Prepared daily production and efficiency reports, contributing to performance monitoring, evaluation of assembly line effectiveness, and data-driven operational improvements."
+      ]
+    },
+    "taci": {
+      "role": "Software Developer Intern - IT Division",
+      "period": "September 2026 - Present",
+      "description": "TACI (Telkom Akses Center Indonesia) is a subsidiary of PT Telkom Indonesia specializing in network access infrastructure and connectivity services across Indonesia. As a Software Developer Intern in the IT Division, I am involved in the development and maintenance of internal software systems, contributing to the digital transformation of the company's operational workflows and service delivery processes.",
+      "jobdesk": [
+        "Developing and maintaining internal web-based applications to support the company's operational and administrative processes within the IT Division.",
+        "Collaborating with the IT team to analyze system requirements, design software solutions, and implement features aligned with business objectives.",
+        "Participating in code reviews and software testing to ensure the quality, performance, and reliability of developed applications.",
+        "Assisting in the documentation of technical specifications, system architecture, and development workflows for knowledge transfer and future maintenance.",
+        "Contributing to the continuous improvement of existing systems by identifying bugs, proposing enhancements, and implementing fixes in an agile development environment."
+      ]
+    }
+  },
+  "volunteerDetails": {
+    "acaraFakul": {
+      "period": "June 2025 - September 2025",
+      "activityTitle": "Event Division Staff",
+      "aboutHeading": "About PKKMB FMIPA",
+      "description": "PKKMB FMIPA UNJ is an orientation program designed to introduce new students of the Faculty of Mathematics and Natural Sciences at Universitas Negeri Jakarta to the academic environment, faculty values, regulations, and campus culture. The program aims to help students adapt to university life by fostering discipline, responsibility, and collaboration, while also providing essential information about academic systems, student organizations, and opportunities for personal and professional development within FMIPA UNJ.",
+      "jobdesk": [
+        "Collaborated with a 15 member event division team to design, plan, and execute faculty orientation programs.",
+        "Supported program logistics, time management, and activity coordination to ensure successful delivery of multiple large scale sessions.",
+        "Assisted in evaluating participant engagement and optimizing event strategies, contributing to a more impactful orientation experience."
+      ],
+      "galleryCaptions": [
+        "Event Division PKKMB FMIPA 2025",
+        "Event Team",
+        "Committee PKKMB FMIPA 2025",
+        "Event Division PKKMB FMIPA 2025"
+      ]
+    },
+    "aflaiesec": {
+      "period": "April 2024 - August 2024",
+      "activityTitle": "Youth & Leadership Development",
+      "aboutHeading": "About AIESEC",
+      "description": "AIESEC is a student led international organization that provides leadership development opportunities through volunteer programs and organizational experiences. In Indonesia, including AIESEC in Universitas Negeri Jakarta (UNJ), AIESEC serves as a platform for university students to develop practical skills such as leadership, teamwork, communication, and project management while engaging in cross cultural and social initiatives. Through its activities, AIESEC in UNJ helps students gain real-world experience and a broader global perspective that supports their personal and professional growth.",
+      "jobdesk": [
+        "Engaged with over 200+ participants from universities such as Universitas Indonesia (UI), Universitas Negeri Jakarta (UNJ), Universitas Trisakti, Universitas Gunadarma, and others, exchanging ideas on current Gen Z issues and global trends.",
+        "Participated in team building activities, including interactive games with members from various universities, which enhanced collaboration and cross cultural communication skills.",
+        "Developed strong leadership abilities through workshops and hands-on experiences.",
+        "Explored content creation strategies, including designing impactful and educational content tailored to diverse audiences and aligned with digital trends.",
+        "Collaborated with coaches and participants to discuss actionable ideas and presented group solutions during a presentation session, where my team successfully delivered its ideas."
+      ],
+      "galleryCaptions": [
+        "AFL AIESEC",
+        "AIESEC in UNJ",
+        "Cross Cultural Session UI x UNJ x Trisakti",
+        "AIESEC in Trisakti",
+        "AIESEC in UNJ"
+      ]
+    },
+    "mipaExpo": {
+      "period": "July 2024",
+      "activityTitle": "Facilitator MIPA EXPO BEMP Ilmu Komputer",
+      "aboutHeading": "About MIPA EXPO",
+      "description": "MIPA EXPO is an exhibition event organized to introduce new students of the Faculty of Mathematics and Natural Sciences (FMIPA) to various student organizations and activity units within the faculty. The expo showcases OPMAWA and FMIPA organizations, such as BEM, LLM, Young Researchers Group, Community Development (Desa Binaan), reptile and plant enthusiast groups, Tank MIPA, and other student communities. Through this event, new students are given the opportunity to explore student activities, understand organizational roles, and discover platforms that support their interests, talents, and academic development within FMIPA.",
+      "jobdesk": [
+        "Presented information to new students regarding the various organizations within the Computer Science program, including the Student Executive Board (BEM) and the Student Legislative (LLM), guiding them on how to get involved based on their interests.",
+        "Facilitated discussions with new students, providing insights into the roles of BEM and LLM to help them determine which organization aligns better with their personal interests and goals.",
+        "Shared insights and experiences with new students, addressing their questions about the Computer Science program."
+      ],
+      "galleryCaptions": [
+        "MIPA EXPO Main Stage",
+        "Exhibition Hall",
+        "Closing Ceremony"
+      ]
+    },
+    "mipaPreneur": {
+      "period": "September 2025",
+      "activityTitle": "Entrepreneurship Development",
+      "aboutHeading": "About MIPA Preneur UNJ",
+      "description": "MIPA Preneur is a student entrepreneurship platform within FMIPA UNJ that aims to cultivate an entrepreneurial mindset among students by supporting the development of business ideas into market-ready products. The initiative provides a space for students to showcase their startups through exhibitions, strengthen their understanding of product positioning, and gain hands-on experience in real business environments. Through this program, student products are introduced directly to potential customers, encouraging practical learning in marketing, sales communication, teamwork, and customer engagement while fostering innovation and creativity within the academic community.",
+      "jobdesk": [
+        "Promoted and marketed student-made products to visitors and potential customers, effectively communicating product value and features.",
+        "Actively engaged in direct sales activities, assisting buyers throughout the purchasing process to support sales performance.",
+        "Collaborated with team members to coordinate sales efforts, manage product availability, and ensure smooth exhibition operations."
+      ],
+      "docsCaptions": [
+        "Main Exhibition Area",
+        "Eatzy Group"
+      ]
+    },
+    "moderatorFakul": {
+      "period": "August 2025",
+      "activityTitle": "Moderator & Event Hosting",
+      "aboutHeading": "About PKKMB FMIPA Day 2 Speakers",
+      "description": "Speakers on Day 2 of PKKMB FMIPA UNJ delivered a motivational session focused on fostering the spirit of achievement among new students. Representatives from Mawapres (Outstanding Student Award) shared their academic journeys, accomplishments, and personal experiences to inspire freshmen to actively pursue excellence in both academic and non-academic fields. This session aimed to motivate new students to build confidence, set clear goals, and take advantage of opportunities throughout their university life at FMIPA UNJ.",
+      "jobdesk": [
+        "Facilitated sessions as Moderator for 1000+ new students, managing speaker transitions including a keynote by Outstanding Student on “Semangat Meraih Prestasi”, and ensuring professional communication with active participant engagement.",
+        "Coordinated agendas, managed speaker transitions, and maintained program flow, ensuring a smooth and memorable experience for participants.",
+        "Promoted enthusiasm and active participation by delivering announcements, interactive sessions, and facilitating Q&A effectively."
+      ],
+      "galleryCaptions": [
+        "Main Stage Discussion",
+        "Interactive Q&A Session"
+      ]
+    },
+    "staffAhliCompas": {
+      "period": "March 2025 - Present",
+      "activityTitle": "Head Staff Department Computer Academic & Science",
+      "aboutHeading": "About BEMP Ilmu Komputer UNJ",
+      "description": "BEMP Ilmu Komputer UNJ (Badan Eksekutif Mahasiswa Program Studi Ilmu Komputer, Universitas Negeri Jakarta) is the official student executive organization that represents and coordinates student activities within the Computer Science program. It serves as a platform for developing leadership, organizational, and communication skills through academic, professional, and social initiatives, while also acting as a bridge between students, faculty, and the institution to support student development and a collaborative academic environment.",
+      "jobdesk": [
+        "Guided and mentored junior staff in executing departmental programs, ensuring they understood their responsibilities and contributed effectively to initiatives such as GEMASTIK, COMPARE, and DECODE.",
+        "Conducted research and created academic resources, including detailed timelines, competition information, and educational content, which supported student participation and engagement in academic development.",
+        "Collaborated with peers and external partners to manage workshops and events, engaging 60+ participants and strengthening departmental outreach through partnerships with 12+ media organizations."
+      ],
+      "galleryCaptions": [
+        "BEMP Ilmu Komputer UNJ 2025-2026",
+        "Department COMPAS 2025",
+        "BEMP Ilmu Komputer UNJ",
+        "BEMP Ilmu Komputer UNJ"
+      ]
+    },
+    "teacher": {
+      "period": "November 2023",
+      "activityTitle": "Education & Social Impact",
+      "aboutHeading": "About Activities",
+      "description": "This activity was conducted as part of the Olympism course, where university students were assigned to teach Olympism related material to high school students at SMK 44 Jakarta. The session involved delivering interactive lessons to a class of more than 40 students, facilitating discussions on the values of Olympism, and addressing students’ questions not only about the subject matter but also about higher education, public universities, and academic life at Universitas Negeri Jakarta (UNJ). To increase engagement, the activity also included game-based learning and experience sharing, helping students gain both academic insight and motivation for their future education.",
+      "jobdesk": [
+        "Instructed a class of 40+ high school students on the principles of Olympism, delivering clear and engaging explanations.",
+        "Facilitated interactive discussions, addressing student questions not only about the course material but also about university admissions and academic life.",
+        "Organized a game based learning session, rewarding correct answers to encourage active participation and enthusiasm.",
+        "Shared personal experiences as a Computer Science student, addressing questions from accounting students curious about the program and its challenges."
+      ],
+      "galleryCaptions": [
+        "Interactive Classroom Session",
+        "Students Mentoring",
+        "Documentation Activity"
+      ]
+    }
+  },
+  "projectDetails": {
+    "bkiTemplate": {
+      "badge": "PT BKI Internship • Data Analyst Project",
+      "period": "April 2026 - Present",
+      "description": "Template description for a Data Analyst project during the internship at PT Biro Klasifikasi Indonesia (BKI). (Template / Ready to be filled)",
+      "content": [
+        {
+          "title": "Data Understanding & Profiling",
+          "explanation": "Template section for initial data exploration, data cleaning, or data profiling performed to ensure data quality at PT BKI. (Template / Ready to be filled)"
+        },
+        {
+          "title": "Core Analysis & Insight Generation",
+          "explanation": "Template section for analysis methods, key metrics/KPIs, and findings relevant to operations or business decisions. (Template / Ready to be filled)"
+        },
+        {
+          "title": "Dashboard Visualization & Recommendations",
+          "explanation": "Template section for final visualizations, interactive dashboards, or strategic recommendations based on the data analysis. (Template / Ready to be filled)"
+        }
+      ]
+    },
+    "breastCancerPrediction": {
+      "badge": "Portfolio Machine Learning Engineer",
+      "period": "June 2026 - July 2026",
+      "description": "Built an end to end machine learning classification pipeline to predict breast cancer recurrence using clinical data from the UCI Machine Learning Repository. Performed exploratory data analysis, preprocessing, feature encoding, hyperparameter tuning, and model evaluation. Compared Logistic Regression, Support Vector Machine (SVM), and Random Forest using Stratified 5-Fold Cross Validation. Logistic Regression achieved the best overall performance based on a composite evaluation emphasizing recall for clinical decision support.",
+      "content": [
+        {
+          "title": "Model Performance Summary & Composite Score",
+          "explanation": "The performance comparison chart presents all model evaluation metrics (Accuracy, Precision, Recall, F1-Score, and ROC AUC) as well as the Composite Score (combining F1, AUC, Recall, and CV F1) for Logistic Regression, SVM (Tuned), and Random Forest (Tuned). The Logistic Regression model achieved the highest Composite Score of 0.5777, driven by strong recall performance to support clinical decision-making."
+        },
+        {
+          "title": "Exploratory Data Analysis & Preprocessing",
+          "explanation": "The analysis began with exploring clinical patient features, handling missing values, encoding categorical variables using One-Hot Encoding, and scaling numerical features so they were optimally prepared for machine learning classification algorithms."
+        },
+        {
+          "title": "Model Evaluation & Hyperparameter Tuning",
+          "explanation": "Implemented Stratified 5-Fold Cross Validation to handle class imbalance in the dataset. Hyperparameter tuning was performed using GridSearchCV to maximize recall and minimize false negatives in predicting breast cancer recurrence."
+        }
+      ]
+    },
+    "creditCardAnalysis": {
+      "badge": "Portfolio Data Analyst",
+      "period": "December 2025 - January 2026",
+      "description": "This project was developed as a comprehensive portfolio initiative to sharpen my technical proficiency in data visualization and financial storytelling. By analyzing a dataset of over 5,000 customers with a $22.3M transaction volume, I successfully derived critical insights into customer segmentation and credit utilization. Through this analysis, I identified the 'Businessman' segment as the key revenue driver and flagged a 27.5% utilization ratio, serving as a proof of concept for how I can leverage interactive dashboards to optimize revenue streams and mitigate credit risks effectively.",
+      "content": [
+        {
+          "title": "Customer Analysis by State Overview",
+          "explanation": "This main dashboard presents key company KPIs, covering a total of 5,054 customers with a cumulative transaction volume of $22.31M. The analysis provides an immediate view of financial health, where total interest earned reached $3.89M and the credit utilization ratio stood at a healthy 27.5%."
+        },
+        {
+          "title": "Revenue Generator by Segment",
+          "explanation": "Performance analysis by profession shows that the 'Businessman' segment is the primary contributor to transaction volume. Although the 'Self-employed' segment has a competitive acquisition cost, the 'Businessman' segment consistently demonstrates the highest transaction activity."
+        },
+        {
+          "title": "Customer Risk & Delinquency Profile",
+          "explanation": "Through risk profile mapping, 317 accounts were identified in delinquent status. State-level heatmap visualizations help identify geographic regions with the highest default rates, enabling more targeted interventions."
+        },
+        {
+          "title": "Demographic & Behavioral Analysis",
+          "explanation": "Based on marital status, the 'Married' group dominates the customer base. Spending behavior analysis reveals that 'Bills', 'Entertainment', and 'Fuel' are the top three customer expense categories, offering valuable insights for designing loyalty programs."
+        },
+        {
+          "title": "Customer Risk & Delinquency Profile",
+          "explanation": "Through risk profile mapping, 317 accounts were identified in delinquent status. State-level heatmap visualizations help identify geographic regions with the highest default rates, enabling more targeted interventions."
+        },
+        {
+          "title": "Demographic & Behavioral Analysis",
+          "explanation": "Based on marital status, the 'Married' group dominates the customer base. Spending behavior analysis reveals that 'Bills', 'Entertainment', and 'Fuel' are the top three customer expense categories, offering valuable insights for designing loyalty programs."
+        }
+      ]
+    },
+    "dtastyum": {
+      "badge": "Web Development Project",
+      "period": "November 2025 - December 2025",
+      "description": "Dtastyum is a culinary web platform designed to provide an interactive food recipe exploration experience. This project was built to sharpen my ability to integrate a responsive frontend with dynamic recipe search functionality.",
+      "content": [
+        {
+          "title": "User Interface & Experience Design",
+          "explanation": "The main focus at this stage was creating a clean and appetizing UI. Using Tailwind CSS, I built a fully responsive layout to ensure users get a great experience on both desktop and mobile devices."
+        },
+        {
+          "title": "Dynamic Recipe Search & Filtering",
+          "explanation": "I implemented a dynamic search feature that allows users to filter recipes by category or ingredients. React components were used to manage search state efficiently without reloading the page."
+        },
+        {
+          "title": "Component-Based Architecture",
+          "explanation": "The website was built with a component-based architecture to simplify code maintenance. Each element such as Navbar, Recipe Card, and Footer was separated into reusable component modules."
+        }
+      ]
+    },
+    "eatzy": {
+      "badge": "Entrepreneurship & Web Project",
+      "period": "September 2025 - November 2025",
+      "description": "Eatzy is an entrepreneurship initiative combining technology solutions with culinary needs. This project focuses not only on developing a website as a marketing platform, but also encompasses business model strategy, target market analysis, and operational management to create a sustainable food service ecosystem.",
+      "content": [
+        {
+          "title": "Business Model & Strategy",
+          "explanation": "Before entering the coding stage, I designed a Business Model Canvas (BMC) to define Eatzy's value proposition. I analyzed customer segmentation and revenue streams to ensure the project had strong business viability in the culinary sector."
+        },
+        {
+          "title": "Modern Frontend Development",
+          "explanation": "The Eatzy web platform was built using React.js to create a dynamic interface. I implemented food category filtering and a simple shopping cart system to demonstrate the digital user transaction flow."
+        },
+        {
+          "title": "Responsive Branding & UI Design",
+          "explanation": "Using a red and white color palette to stimulate appetite, I designed an interface focused on product visuals. Every responsive element ensures customers can browse the menu or place orders comfortably from a smartphone."
+        }
+      ]
+    },
+    "marketBasket": {
+      "badge": "Portfolio Data Analyst",
+      "period": "January 2026",
+      "description": "This project uses the Apriori algorithm to identify product relationship patterns in retail transactions. The analysis helps determine product bundling strategies and shelf layout optimization to increase sales volume through customer shopping pattern insights.",
+      "content": [
+        {
+          "title": "Exploratory Data Analysis (EDA)",
+          "explanation": "The process began with exploring transaction data to observe the most popular products (top items) and shopping frequency trends. These insights were crucial for validating the data before running the association algorithm."
+        },
+        {
+          "title": "Association Rules Discovery",
+          "explanation": "Implemented the Apriori algorithm to extract association rules. I focused on Support, Confidence, and Lift metrics to identify product pairs with strong and significant purchasing correlations."
+        },
+        {
+          "title": "Pattern Visualization & Business Strategy",
+          "explanation": "The final results were visualized to provide concrete business recommendations, such as placing complementary products close together or creating value bundles based on frequently co-purchased items."
+        }
+      ]
+    },
+    "retailSales": {
+      "badge": "Portfolio Data Analyst",
+      "period": "October 2025 - December 2025",
+      "description": "This project aims to analyze historical sales performance in the retail sector to identify seasonal trends, top-performing products, and pricing strategy effectiveness. The analysis provides a data foundation for inventory planning and sales targets in upcoming periods.",
+      "content": [
+        {
+          "title": "Sales Trend & Seasonality Analysis",
+          "explanation": "I conducted time-series analysis to map daily and monthly sales fluctuations. This stage identified significant spikes on weekends and national holidays that require more intensive stock management."
+        },
+        {
+          "title": "Product Performance Matrix",
+          "explanation": "Through product segmentation, I categorized items based on sales volume and profitability. The results showed the distribution of 'Star' products that contribute the largest margin percentage for the company."
+        },
+        {
+          "title": "Retail Executive Dashboard",
+          "explanation": "The final stage included developing an interactive dashboard in Looker Studio summarizing key metrics (Revenue, MoM Growth, Avg Transaction Value) to help stakeholders make fast strategic decisions."
+        },
+        {
+          "title": "Product Performance Matrix",
+          "explanation": "Through product segmentation, I categorized items based on sales volume and profitability. The results showed the distribution of 'Star' products that contribute the largest margin percentage for the company."
+        },
+        {
+          "title": "Retail Executive Dashboard",
+          "explanation": "The final stage included developing an interactive dashboard in Looker Studio summarizing key metrics (Revenue, MoM Growth, Avg Transaction Value) to help stakeholders make fast strategic decisions."
+        }
+      ]
+    },
+    "supermarketSales": {
+      "badge": "Portfolio Data Analyst",
+      "period": "October 2025 - December 2025",
+      "description": "This project aims to analyze supermarket sales data across branches to evaluate operational performance. The analysis covers daily revenue trends, profit distribution across product categories, and the correlation between service ratings and customer loyalty to provide management insights for strategic decision-making.",
+      "content": [
+        {
+          "title": "Descriptive & Branch Performance Analysis",
+          "explanation": "The initial stage focused on comparing performance across supermarket branches. I identified the branch with the highest transaction volume and analyzed the most preferred customer payment methods to optimize cashier operations."
+        },
+        {
+          "title": "Product Line & Margin Insights",
+          "explanation": "Through data visualization, I broke down gross income contributions from each product line. The results highlighted which product lines delivered the highest profit margins even when their sales volume was lower than staple categories."
+        },
+        {
+          "title": "Customer Satisfaction & Rating Analysis",
+          "explanation": "I analyzed the distribution of customer ratings by membership type and gender. These insights help management understand the factors influencing customer satisfaction at each branch to improve service standards."
+        },
+        {
+          "title": "Product Line & Margin Insights",
+          "explanation": "Through data visualization, I broke down gross income contributions from each product line. The results highlighted which product lines delivered the highest profit margins even when their sales volume was lower than staple categories."
+        },
+        {
+          "title": "Customer Satisfaction & Rating Analysis",
+          "explanation": "I analyzed the distribution of customer ratings by membership type and gender. These insights help management understand the factors influencing customer satisfaction at each branch to improve service standards."
+        }
+      ]
+    },
+    "userRetention": {
+      "badge": "Portfolio Data Analyst",
+      "period": "December 2025 - January 2026",
+      "description": "This project focuses on customer loyalty analysis using Cohort Analysis techniques. By tracking user cohort behavior over time, I identified critical points where users stop using the service (churn) and provided strategic recommendations to increase Customer Lifetime Value (CLV).",
+      "content": [
+        {
+          "title": "Data Preparation & Cleaning",
+          "explanation": "The first step involved transforming raw transaction data into a time-series format. I performed data cleaning to ensure every transaction had a valid User ID and Timestamp for accurate cohort grouping."
+        },
+        {
+          "title": "Cohort Analysis Heatmap",
+          "explanation": "I built a monthly retention matrix using Python. This heatmap visualization shows the percentage of users returning to transact after their first month of joining, helping detect retention drops in specific periods."
+        },
+        {
+          "title": "Strategic Recommendations",
+          "explanation": "Based on the discovered patterns, I formulated intervention strategies for user segments with high churn rates. The analysis results were visualized through an interactive dashboard to help product teams monitor user base health in real time."
+        }
+      ]
+    },
+    "workwell": {
+      "badge": "Portfolio Fullstack Web Developer",
+      "period": "May 2026 - July 2026",
+      "description": "A modern web application that helps employees maintain physical and mental well-being through wellness tracking, healthy habit reminders, interactive dashboards, and educational resources. Developed using a user-centered Design Thinking approach with a focus on SDG 3 (Good Health and Well-being).",
+      "content": [
+        {
+          "title": "Personalized Wellness Dashboard",
+          "explanation": "The main interactive dashboard provides a daily summary of users' physical and mental health. It visualizes hydration tracking, screen time duration, physical activity, and daily stress levels in real time to help employees build healthy habits in the workplace."
+        },
+        {
+          "title": "Smart Habits & Reminders",
+          "explanation": "A periodic reminder feature for eye and muscle stretching to minimize work fatigue caused by prolonged sitting. The reminders were designed using Design Thinking so they do not disrupt work focus while remaining effective at maintaining physical wellness."
+        },
+        {
+          "title": "Educational Resources & Analytics",
+          "explanation": "Provides digital health education modules as well as long-term trend analytics to observe individual productivity and well-being patterns, helping companies design more targeted wellness programs for employee welfare."
+        }
+      ]
+    }
+  }
+}

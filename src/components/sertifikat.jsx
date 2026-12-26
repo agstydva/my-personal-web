@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const certificates = [
     { id: 1, img: "/images/data-science-dicoding.png", title: "Data Science Fundamental" },
@@ -16,6 +17,7 @@ const certificates = [
 ];
 
 const Sertifikat = () => {
+    const { t } = useTranslation();
     const scrollingList = [...certificates, ...certificates];
 
     return (
@@ -41,11 +43,11 @@ const Sertifikat = () => {
             <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-24 xl:px-40 mb-12 text-center">
                 <div className="flex flex-col items-center justify-center gap-3">
                     <h2 className="text-2xl sm:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center tracking-tight">
-                        Certifications & Technical Training
+                        {t('sections.certifications.title')}
                     </h2>
                     {/* <div className="w-16 h-1 bg-blue-600 rounded-full"></div> */}
                     <p className="text-slate-500 dark:text-slate-400 font-medium max-w-5xl mx-auto leading-relaxed text-sm sm:text-base">
-                        A collection of professional certifications and completed courses focused on developing technical and analytical skills.
+                        {t('sections.certifications.subtitle')}
                     </p>
                 </div>
             </div>
@@ -76,7 +78,7 @@ const Sertifikat = () => {
 
                                 <div className="mt-4 px-2 pb-2 text-center">
                                     <h3 className="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-50 uppercase tracking-wider transition-colors duration-500 group-hover:text-blue-700 dark:group-hover:text-indigo-400 truncate">
-                                        {cert.title}
+                                        {t(`certificates.${cert.id}`, { defaultValue: cert.title })}
                                     </h3>
                                     <div className="relative h-1 w-8 bg-blue-100 dark:bg-slate-800 mt-3 mx-auto rounded-full overflow-hidden transition-all duration-500 group-hover:w-16">
                                         <div className="absolute inset-0 bg-blue-600 translate-x-[-100%] group-hover:translate-x-[0%] transition-transform duration-700"></div>

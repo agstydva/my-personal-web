@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import ScrollReveal from './ScrollReveal';
 
 const projectCategories = [
@@ -269,7 +270,7 @@ const projectsData = [
   },
 ];
 
-const ProjectCard = ({ project }) => (
+const ProjectCard = ({ project, roles, date, description, viewLabel }) => (
   <div className="group bg-white dark:bg-slate-900 rounded-lg shadow-lg dark:shadow-none overflow-hidden border border-gray-100 dark:border-slate-800 transform hover:-translate-y-2 hover:shadow-2xl hover:ring-1 hover:ring-indigo-500/20 dark:hover:border-indigo-500/50 transition-all duration-300 flex flex-col h-full">
     {/* Gambar Proyek */}
     <div className="h-56 w-full bg-gray-200 dark:bg-slate-800 flex items-center justify-center relative overflow-hidden">
@@ -288,8 +289,8 @@ const ProjectCard = ({ project }) => (
     <div className="p-5 flex flex-col flex-grow">
       {/* Judul */}
       <h3 className="text-xl font-bold text-gray-900 dark:text-slate-50 mb-1 line-clamp-1 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors duration-300">{project.title}</h3>
-      <p className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 mb-1 line-clamp-1">{project.roles}</p>
-      <p className="text-xs text-gray-500 dark:text-slate-400 mb-3">{project.date}</p>
+      <p className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 mb-1 line-clamp-1">{roles}</p>
+      <p className="text-xs text-gray-500 dark:text-slate-400 mb-3">{date}</p>
 
       {/* Tech Stack Badges */}
       {project.techStack && project.techStack.length > 0 && (
@@ -306,21 +307,22 @@ const ProjectCard = ({ project }) => (
       )}
 
       <p className="text-sm text-gray-600 dark:text-slate-300 mb-4 line-clamp-3 flex-grow">
-        {project.description}
+        {description}
       </p>
 
       <Link
         to={project.path || "/under-construction"}
         /* hover button */
-        className="w-full mt-auto py-2.5 text-sm block text-center bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+        className="w-full mt-auto py-2.5 px-3 text-sm block text-center whitespace-nowrap bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
       >
-        View Project
+        {viewLabel}
       </Link>
     </div>
   </div>
 );
 
 const ProjectExperience = () => {
+  const { t } = useTranslation();
   const [activeCategory, setActiveCategory] = useState('All');
 
   const filteredProjects = activeCategory === 'All'
@@ -334,10 +336,10 @@ const ProjectExperience = () => {
         <ScrollReveal animation="fade-up" duration={800}>
           <div className="flex flex-col items-center justify-center gap-3">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center">
-              Project Experience
+              {t('sections.projects.title')}
             </h2>
             <p className="text-slate-500 dark:text-slate-400 font-medium max-w-6xl mx-auto mb-10 leading-relaxed text-sm sm:text-base text-center">
-              An overview of academic and personal projects focused on applying concepts, solving problems, and delivering practical outcomes.
+              {t('sections.projects.subtitle')}
             </p>
           </div>
         </ScrollReveal>
@@ -351,14 +353,14 @@ const ProjectExperience = () => {
                   key={category}
                   onClick={() => setActiveCategory(category)}
                   className={`
-                        px-3 sm:px-4 py-1.5 rounded-full font-medium text-[11px] sm:text-xs transition-all duration-300 whitespace-nowrap
+                        px-3 sm:px-4 py-1.5 rounded-full font-medium text-[11px] sm:text-xs transition-all duration-300 whitespace-nowrap shrink-0
                         ${activeCategory === category
                       ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white dark:text-white! shadow-lg shadow-indigo-500/30 transform scale-105'
                       : 'text-gray-400 hover:text-white hover:bg-white/10 dark:bg-slate-900! dark:text-slate-300! dark:hover:text-white! dark:hover:bg-slate-800!'
                     }
                       `}
                 >
-                  {category}
+                  {t(`projectFilters.${category}`, { defaultValue: category })}
                 </button>
               ))}
             </div>
@@ -368,7 +370,13 @@ const ProjectExperience = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 xl:gap-8">
           {filteredProjects.map((project, index) => (
             <ScrollReveal key={project.id} animation="fade-up" delay={(index % 4) * 150} duration={1000}>
-              <ProjectCard project={project} />
+              <ProjectCard
+                project={project}
+                roles={t(`projects.${project.id}.roles`, { defaultValue: project.roles })}
+                date={t(`projects.${project.id}.date`, { defaultValue: project.date })}
+                description={t(`projects.${project.id}.description`, { defaultValue: project.description })}
+                viewLabel={t('buttons.viewProject')}
+              />
             </ScrollReveal>
           ))}
 
@@ -377,7 +385,11 @@ const ProjectExperience = () => {
               <svg className="w-16 h-16 mb-4 text-gray-300 dark:text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
-              <p className="text-lg font-medium">No projects available in the "{activeCategory}" category</p>
+              <p className="text-lg font-medium">
+                {t('sections.projects.empty', {
+                  category: t(`projectFilters.${activeCategory}`, { defaultValue: activeCategory })
+                })}
+              </p>
             </div>
           )}
         </div>

@@ -1,14 +1,16 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const Footer = () => {
+  const { t } = useTranslation();
   const currentYear = new Date().getFullYear();
 
   const footerLinks = [
-    { name: 'Home', href: '/#home' },
-    { name: 'Skills', href: '/#skills' },
-    { name: 'Experience', href: '/#working-experience' },
-    { name: 'Education', href: '/#education' },
-    { name: 'Organization', href: '/#organization' },
+    { key: 'home', href: '/#home' },
+    { key: 'skills', href: '/#skills' },
+    { key: 'experience', href: '/#working-experience' },
+    { key: 'education', href: '/#education' },
+    { key: 'organization', href: '/#organization' },
   ];
 
   return (
@@ -23,16 +25,15 @@ const Footer = () => {
               Agastya Dava
             </h2>
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm mb-8">
-              Computer Science student at Universitas Negeri Jakarta. Passionate about Fullstack Development,
-              Data Analysis, Industrial Digitalization & Automation, and creating meaningful digital experiences.
+              {t('footer.bio')}
             </p>
 
             <div className="flex gap-4">
               <a
                 href="mailto:agastyadava01@gmail.com"
-                className="group relative inline-flex items-center gap-2 px-8 py-3 bg-white text-black font-bold rounded-full overflow-hidden transition-all duration-300 hover:bg-indigo-600 hover:text-white dark:bg-slate-800 dark:text-slate-100! dark:hover:bg-indigo-600 dark:hover:text-white! shadow-lg dark:shadow-none active:scale-95"
+                className="group relative inline-flex items-center gap-2 px-8 py-3 bg-white text-black font-bold rounded-full overflow-hidden whitespace-nowrap transition-all duration-300 hover:bg-indigo-600 hover:text-white dark:bg-slate-800 dark:text-slate-100! dark:hover:bg-indigo-600 dark:hover:text-white! shadow-lg dark:shadow-none active:scale-95"
               >
-                <span className="relative z-10 text-xs uppercase tracking-wider">Get In Touch</span>
+                <span className="relative z-10 text-xs uppercase tracking-wider">{t('buttons.getInTouch')}</span>
                 <svg
                   className="relative z-10 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"
                   fill="none"
@@ -47,17 +48,17 @@ const Footer = () => {
 
           <div className="md:col-span-3">
             <h3 className="text-xs font-bold uppercase tracking-[0.3em] mb-8">
-              Navigation
+              {t('footer.navigation')}
             </h3>
             <ul className="space-y-4">
               {footerLinks.map((link) => (
-                <li key={link.name}>
+                <li key={link.key}>
                   <a
                     href={link.href}
                     className="text-gray-400 dark:text-slate-400! hover:text-white dark:hover:text-white! text-sm transition-colors duration-300 flex items-center group"
                   >
                     <span className="h-[1px] w-0 bg-indigo-500 group-hover:w-4 mr-0 group-hover:mr-3 transition-all duration-300"></span>
-                    {link.name}
+                    {t(`footer.links.${link.key}`)}
                   </a>
                 </li>
               ))}
@@ -67,7 +68,7 @@ const Footer = () => {
           {/* Contact */}
           <div className="md:col-span-4">
             <h3 className="text-xs font-bold uppercase tracking-[0.3em] mb-8">
-              Connect With Me
+              {t('footer.connectWithMe')}
             </h3>
             <div className="space-y-6">
               <a
