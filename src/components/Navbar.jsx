@@ -4,10 +4,11 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [isDark, setIsDark] = useState(() => {
-    if (typeof document !== 'undefined') {
-      return document.documentElement.classList.contains('dark');
+    try {
+      return localStorage.getItem('theme') === 'dark';
+    } catch {
+      return false;
     }
-    return false;
   });
 
   const navLinks = [
@@ -27,22 +28,12 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    const handleSystemThemeChange = (e) => {
-      if (!localStorage.getItem('theme')) {
-        document.documentElement.classList.toggle('dark', e.matches);
-        setIsDark(e.matches);
-      }
-    };
-    mediaQuery.addEventListener('change', handleSystemThemeChange);
-    return () => mediaQuery.removeEventListener('change', handleSystemThemeChange);
-  }, []);
-
   const toggleTheme = () => {
     const nextDark = !isDark;
     document.documentElement.classList.toggle('dark', nextDark);
-    localStorage.setItem('theme', nextDark ? 'dark' : 'light');
+    try {
+      localStorage.setItem('theme', nextDark ? 'dark' : 'light');
+    } catch {}
     setIsDark(nextDark);
   };
 

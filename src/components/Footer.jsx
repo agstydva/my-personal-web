@@ -23,7 +23,7 @@ const Footer = () => {
               Agastya Dava
             </h2>
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm mb-8">
-              Computer Science student at Universitas Negeri Jakarta. Passionate about Web Development,
+              Computer Science student at Universitas Negeri Jakarta. Passionate about Fullstack Development,
               Data Analysis, Industrial Digitalization & Automation, and creating meaningful digital experiences.
             </p>
 
