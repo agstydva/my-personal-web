@@ -30,7 +30,7 @@ const Bki = () => {
     };
 
     return (
-        <div className="min-h-screen w-full bg-[#f8fafc] flex flex-col overflow-x-hidden">
+        <div className="min-h-screen w-full bg-[#f8fafc] dark:bg-slate-950 flex flex-col overflow-x-hidden transition-colors duration-300">
 
             <Navbar />
 
@@ -38,36 +38,36 @@ const Bki = () => {
                 
                 {/* HEADER SECTION */}
                 <header className="mb-12">
-                    <h1 className="text-5xl md:text-7xl font-black text-slate-900 mb-4 tracking-tighter hover:text-indigo-600 transition-colors duration-500">
+                    <h1 className="text-5xl md:text-7xl font-black text-slate-900 dark:text-slate-50 mb-4 tracking-tighter hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-500">
                         {workData.company}
                     </h1>
-                    <p className="text-indigo-600 font-bold text-xl uppercase tracking-widest mb-6">{workData.role}</p>
+                    <p className="text-indigo-600 dark:text-indigo-400 font-bold text-xl uppercase tracking-widest mb-6">{workData.role}</p>
                     
-                    <div className="flex flex-wrap items-center gap-y-2 gap-x-8 text-slate-500 font-semibold">
+                    <div className="flex flex-wrap items-center gap-y-2 gap-x-8 text-slate-500 dark:text-slate-400 font-semibold">
                         <div className="flex items-center gap-2 group cursor-default">
-                            <svg className="w-5 h-5 text-indigo-500 transition-transform group-hover:bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg className="w-5 h-5 text-indigo-500 dark:text-indigo-400 transition-transform group-hover:bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                             </svg>
-                            <span className="group-hover:text-slate-800 transition-colors">{workData.location}</span>
+                            <span className="group-hover:text-slate-800 dark:group-hover:text-slate-200 transition-colors">{workData.location}</span>
                         </div>
                         <div className="flex items-center gap-2 group cursor-default">
-                            <svg className="w-5 h-5 text-indigo-500 transition-transform group-hover:rotate-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg className="w-5 h-5 text-indigo-500 dark:text-indigo-400 transition-transform group-hover:rotate-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                             </svg>
-                            <span className="group-hover:text-slate-800 transition-colors">{workData.period}</span>
+                            <span className="group-hover:text-slate-800 dark:group-hover:text-slate-200 transition-colors">{workData.period}</span>
                         </div>
                     </div>
                 </header>
 
                 {/* WORKPLACE GALLERY */}
                 <section className="mb-20">
-                    <h2 className="text-2xl font-bold text-slate-900 mb-8 flex items-center gap-3">
+                    <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-50 mb-8 flex items-center gap-3">
                         <div className="w-2 h-8 bg-indigo-600 rounded-full"></div>
                         Workplace Gallery
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                         {[1, 2, 3].map((item) => (
-                            <div key={item} className="group relative aspect-video rounded-3xl overflow-hidden shadow-md bg-gray-200 border-4 border-white transition-all duration-500 hover:shadow-2xl hover:scale-[1.03]">
+                            <div key={item} className="group relative aspect-video rounded-3xl overflow-hidden shadow-md dark:shadow-none bg-gray-200 dark:bg-slate-900 border-4 border-white dark:border-slate-800 transition-all duration-500 hover:shadow-2xl hover:scale-[1.03]">
                                 <img 
                                     src={`/images/bki-${item}.jpg`} 
                                     alt="Workplace at BKI" 
@@ -83,14 +83,14 @@ const Bki = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
                     {/* DESCRIPTION */}
                     <section className="p-2">
-                        <h2 className="text-2xl font-bold text-slate-900 mb-6 tracking-tight">Experience Description</h2>
-                        <p className="text-slate-600 leading-relaxed text-lg text-justify border-l-4 border-indigo-100 pl-6 italic hover:border-indigo-500 transition-colors duration-500">
+                        <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-50 mb-6 tracking-tight">Experience Description</h2>
+                        <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-lg text-justify border-l-4 border-indigo-100 dark:border-indigo-500/40 pl-6 italic hover:border-indigo-500 transition-colors duration-500">
                             {workData.description}
                         </p>
                     </section>
 
                     {/* RESPONSIBILITY CARD */}
-                    <section className="bg-slate-900 rounded-[2.5rem] p-8 md:p-12 text-white shadow-2xl relative overflow-hidden group transition-all duration-500 hover:-translate-y-2 hover:shadow-indigo-500/20 hover:shadow-2xl">
+                    <section className="bg-slate-900 dark:border dark:border-slate-800 rounded-[2.5rem] p-8 md:p-12 text-white shadow-2xl dark:shadow-none relative overflow-hidden group transition-all duration-500 hover:-translate-y-2 hover:shadow-indigo-500/20 hover:shadow-2xl">
                         <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-500/10 rounded-full -mr-16 -mt-16 blur-2xl transition-all duration-700 group-hover:bg-indigo-500/30 group-hover:scale-150"></div>
                         <h2 className="text-2xl font-bold mb-8 relative z-10 transition-colors group-hover:text-indigo-400">Key Responsibilities</h2>
                         <ul className="space-y-6 relative z-10">

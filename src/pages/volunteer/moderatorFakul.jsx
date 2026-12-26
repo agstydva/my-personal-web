@@ -32,7 +32,7 @@ const ModeratorFakul = () => {
     };
 
     return (
-        <div className="min-h-screen w-full bg-[#fcfcfc] flex flex-col overflow-x-hidden font-sans">
+        <div className="min-h-screen w-full bg-[#fcfcfc] dark:bg-slate-950 flex flex-col overflow-x-hidden font-sans transition-colors duration-300">
             <Navbar />
 
             <main className="flex-grow w-full max-w-7xl mx-auto px-6 pt-32 pb-20">
@@ -40,24 +40,24 @@ const ModeratorFakul = () => {
                 {/* HEADER SECTION */}
                 <header className="mb-14">
                     <div className="flex flex-col md:flex-row items-center gap-8 mb-6">
-                        <div className="w-24 h-24 md:w-36 md:h-36 rounded-3xl p-4 flex items-center justify-center border border-slate-100 transition-transform hover:rotate-3">
+                        <div className="w-24 h-24 md:w-36 md:h-36 rounded-3xl p-4 flex items-center justify-center border border-slate-100 dark:border-slate-800 dark:bg-slate-900 transition-transform hover:rotate-3">
                             <img src={orgData.logo} alt="Logo" className="w-full h-full object-contain" />
                         </div>
                         <div className="text-center md:text-left">
-                            <h1 className="text-lg md:text-2xl font-extrabold text-slate-900 mb-2 tracking-tight hover:text-purple-600 transition-colors duration-500 uppercase leading-tight">
+                            <h1 className="text-lg md:text-2xl font-extrabold text-slate-900 dark:text-slate-50 mb-2 tracking-tight hover:text-purple-600 dark:hover:text-indigo-400 transition-colors duration-500 uppercase leading-tight">
                                 {orgData.title}
                             </h1>
-                            <p className="text-purple-600 font-bold text-xl uppercase tracking-widest">{orgData.activityTitle}</p>
+                            <p className="text-purple-600 dark:text-indigo-400 font-bold text-xl uppercase tracking-widest">{orgData.activityTitle}</p>
                         </div>
                     </div>
                     
-                    <div className="flex items-center gap-3 text-slate-500 font-bold justify-center md:justify-start group/period cursor-default w-fit">
-                        <div className="p-2 bg-purple-50 rounded-lg group-hover/period:bg-purple-100 transition-colors duration-300">
-                            <svg className="w-5 h-5 text-purple-600 transition-transform duration-300 group-hover/period:scale-110 group-hover/period:rotate-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <div className="flex items-center gap-3 text-slate-500 dark:text-slate-400 font-bold justify-center md:justify-start group/period cursor-default w-fit">
+                        <div className="p-2 bg-purple-50 dark:bg-slate-800 rounded-lg group-hover/period:bg-purple-100 dark:group-hover/period:bg-slate-700 transition-colors duration-300">
+                            <svg className="w-5 h-5 text-purple-600 dark:text-indigo-400 transition-transform duration-300 group-hover/period:scale-110 group-hover/period:rotate-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <span className="group-hover/period:text-purple-700 transition-colors duration-300">
+                        <span className="group-hover/period:text-purple-700 dark:group-hover/period:text-indigo-400 transition-colors duration-300">
                             {orgData.period}
                         </span>
                     </div>
@@ -66,11 +66,11 @@ const ModeratorFakul = () => {
                 {/* OVERVIEW SECTION */}
                 <section className="mb-16">
                     <div className="max-w-4xl">
-                        <h2 className="text-lg md:text-xl tracking-[0.2em] text-purple-600 font-black mb-6 flex items-center gap-3">
+                        <h2 className="text-lg md:text-xl tracking-[0.2em] text-purple-600 dark:text-indigo-400 font-black mb-6 flex items-center gap-3">
                             <span className="w-2 h-8 bg-purple-600 rounded-full"></span>
                             About PKKMB FMIPA Day 2 Speakers
                         </h2>
-                        <p className="text-slate-600 leading-relaxed text-lg text-justify border-l-4 border-purple-500 pl-8 pr-8 py-8 bg-white rounded-r-[2.5rem] shadow-sm">
+                        <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-lg text-justify border-l-4 border-purple-500 pl-8 pr-8 py-8 bg-white dark:bg-slate-900 rounded-r-[2.5rem] shadow-sm dark:shadow-none">
                             "{orgData.description}"
                         </p>
                     </div>
@@ -81,13 +81,13 @@ const ModeratorFakul = () => {
                     {/* GALLERY */}
                     <div className="lg:col-span-7">
                         <div className="flex items-center gap-4 mb-8">
-                            <h2 className="text-2xl font-bold text-slate-900 tracking-[0.1em]">Documentation</h2>
-                            <span className="flex-grow h-[1px] bg-slate-200"></span>
+                            <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-50 tracking-[0.1em]">Documentation</h2>
+                            <span className="flex-grow h-[1px] bg-slate-200 dark:bg-slate-800"></span>
                         </div>
                         
                         <div className="grid grid-cols-2 gap-6 md:gap-10">
                             {orgData.gallery.slice(0, 2).map((img, index) => (
-                                <div key={index} className="group relative aspect-[9/16] rounded-2xl overflow-hidden shadow-2xl border-4 border-white transition-all duration-700 hover:shadow-purple-500/30 hover:-translate-y-3">
+                                <div key={index} className="group relative aspect-[9/16] rounded-2xl overflow-hidden shadow-2xl dark:shadow-none border-4 border-white dark:border-slate-800 transition-all duration-700 hover:shadow-purple-500/30 hover:-translate-y-3">
                                 <img 
                                     src={img.src} 
                                     alt="..." 
@@ -109,7 +109,7 @@ const ModeratorFakul = () => {
 
                     {/* RESPONSIBILITIES */}
                     <aside className="lg:col-span-5 lg:sticky lg:top-40 pt-12">
-                        <section className="bg-slate-900 rounded-[2.5rem] p-8 md:p-12 text-white shadow-2xl relative overflow-hidden group transition-all duration-500 hover:-translate-y-2 hover:shadow-purple-500/20 hover:shadow-2xl border-t-4 border-purple-600">
+                        <section className="bg-slate-900 dark:border dark:border-slate-800 rounded-[2.5rem] p-8 md:p-12 text-white shadow-2xl dark:shadow-none relative overflow-hidden group transition-all duration-500 hover:-translate-y-2 hover:shadow-purple-500/20 hover:shadow-2xl border-t-4 border-purple-600">
                             
                             <h2 className="text-2xl font-bold mb-8 relative z-10 transition-colors group-hover:text-purple-400 uppercase tracking-tight italic">
                                 Key Responsibilities
@@ -131,7 +131,7 @@ const ModeratorFakul = () => {
                             </ul>
                         </section>
 
-                        <div className="mt-8 p-6 bg-white rounded-[2rem] border-2 border-dashed border-purple-100 text-center group hover:border-purple-500 hover:bg-purple-50/50 transition-all duration-500 shadow-sm cursor-default">
+                        <div className="mt-8 p-6 bg-white dark:bg-slate-900 rounded-[2rem] border-2 border-dashed border-purple-100 dark:border-slate-800 text-center group hover:border-purple-500 hover:bg-purple-50/50 dark:hover:bg-slate-800 transition-all duration-500 shadow-sm dark:shadow-none cursor-default">
                             <p className="text-purple-400 group-hover:text-purple-600 font-black uppercase text-sm tracking-[0.3em] transition-all duration-500 group-hover:scale-105">
                                 #Faculty_Event_2025
                             </p>

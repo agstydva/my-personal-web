@@ -34,7 +34,7 @@ const TeacherVolunteer = () => {
     };
 
     return (
-        <div className="min-h-screen w-full bg-[#f8fafc] flex flex-col overflow-x-hidden font-sans">
+        <div className="min-h-screen w-full bg-[#f8fafc] dark:bg-slate-950 flex flex-col overflow-x-hidden font-sans transition-colors duration-300">
             <Navbar />
 
             <main className="flex-grow w-full max-w-7xl mx-auto px-6 pt-32 pb-20">
@@ -42,24 +42,24 @@ const TeacherVolunteer = () => {
                 {/* HEADER SECTION */}
                 <header className="mb-14">
                     <div className="flex flex-col md:flex-row items-center gap-8 mb-6">
-                        <div className="w-24 h-24 md:w-32 md:h-32 rounded-3xl p-4 flex items-center justify-center border border-blue-100 transition-transform hover:rotate-3">
+                        <div className="w-24 h-24 md:w-32 md:h-32 rounded-3xl p-4 flex items-center justify-center border border-blue-100 dark:border-slate-800 dark:bg-slate-900 transition-transform hover:rotate-3">
                             <img src={orgData.logo} alt="Logo" className="w-full h-full object-contain" />
                         </div>
                         <div className="text-center md:text-left">
-                            <h1 className="text-lg md:text-2xl font-extrabold text-slate-900 mb-1 tracking-tight hover:text-blue-600 transition-colors duration-500 uppercase leading-tight">
+                            <h1 className="text-lg md:text-2xl font-extrabold text-slate-900 dark:text-slate-50 mb-1 tracking-tight hover:text-blue-600 dark:hover:text-indigo-400 transition-colors duration-500 uppercase leading-tight">
                                 {orgData.title}
                             </h1>
-                            <p className="text-blue-600 font-bold text-xl uppercase tracking-widest">{orgData.activityTitle}</p>
+                            <p className="text-blue-600 dark:text-indigo-400 font-bold text-xl uppercase tracking-widest">{orgData.activityTitle}</p>
                         </div>
                     </div>
                     
-                    <div className="flex items-center gap-3 text-slate-500 font-bold justify-center md:justify-start group/period cursor-default w-fit">
-                        <div className="p-2 bg-blue-50 rounded-lg group-hover/period:bg-blue-100 transition-colors duration-300">
-                            <svg className="w-5 h-5 text-blue-600 transition-transform duration-300 group-hover/period:scale-110 group-hover/period:rotate-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <div className="flex items-center gap-3 text-slate-500 dark:text-slate-400 font-bold justify-center md:justify-start group/period cursor-default w-fit">
+                        <div className="p-2 bg-blue-50 dark:bg-slate-800 rounded-lg group-hover/period:bg-blue-100 dark:group-hover/period:bg-slate-700 transition-colors duration-300">
+                            <svg className="w-5 h-5 text-blue-600 dark:text-indigo-400 transition-transform duration-300 group-hover/period:scale-110 group-hover/period:rotate-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                             </svg>
                         </div>
-                        <span className="group-hover/period:text-blue-700 transition-colors duration-300">
+                        <span className="group-hover/period:text-blue-700 dark:group-hover/period:text-indigo-400 transition-colors duration-300">
                             {orgData.period}
                         </span>
                     </div>
@@ -68,11 +68,11 @@ const TeacherVolunteer = () => {
                 {/* OVERVIEW SECTION */}
                 <section className="mb-16">
                     <div className="max-w-4xl">
-                        <h2 className="text-lg md:text-xl tracking-[0.2em] text-blue-600 font-black mb-6 flex items-center gap-3">
+                        <h2 className="text-lg md:text-xl tracking-[0.2em] text-blue-600 dark:text-indigo-400 font-black mb-6 flex items-center gap-3">
                             <span className="w-2 h-8 bg-blue-600 rounded-full"></span>
                             About Activities
                         </h2>
-                        <p className="text-slate-600 leading-relaxed text-lg text-justify border-l-4 border-blue-500 pl-8 pr-8 py-8 bg-white rounded-r-[2.5rem] shadow-sm italic">
+                        <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-lg text-justify border-l-4 border-blue-500 pl-8 pr-8 py-8 bg-white dark:bg-slate-900 rounded-r-[2.5rem] shadow-sm dark:shadow-none italic">
                             "{orgData.description}"
                         </p>
                     </div>
@@ -83,13 +83,13 @@ const TeacherVolunteer = () => {
                 
                     <div className="lg:col-span-7">
                         <div className="flex items-center gap-4 mb-8">
-                            <h2 className="text-2xl font-bold text-slate-900 uppercase tracking-tight italic">Teaching Documentation</h2>
-                            <span className="flex-grow h-[1px] bg-blue-100"></span>
+                            <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-50 uppercase tracking-tight italic">Teaching Documentation</h2>
+                            <span className="flex-grow h-[1px] bg-blue-100 dark:bg-slate-800"></span>
                         </div>
                         
                         <div className="grid grid-cols-2 gap-6">
                            
-                            <div className="col-span-2 group relative aspect-video rounded-[2.5rem] overflow-hidden shadow-lg border-4 border-white transition-all duration-700 hover:shadow-blue-500/20 hover:-translate-y-2">
+                            <div className="col-span-2 group relative aspect-video rounded-[2.5rem] overflow-hidden shadow-lg dark:shadow-none border-4 border-white dark:border-slate-800 transition-all duration-700 hover:shadow-blue-500/20 hover:-translate-y-2">
                                 <img 
                                     src={orgData.gallery[0].src} 
                                     alt="Main highlight" 
@@ -103,7 +103,7 @@ const TeacherVolunteer = () => {
 
     
         {orgData.gallery.slice(1, 3).map((img, index) => (
-            <div key={index} className="group relative aspect-video rounded-[2rem] overflow-hidden shadow-lg border-4 border-white transition-all duration-700 hover:shadow-blue-500/20 hover:-translate-y-2">
+            <div key={index} className="group relative aspect-video rounded-[2rem] overflow-hidden shadow-lg dark:shadow-none border-4 border-white dark:border-slate-800 transition-all duration-700 hover:shadow-blue-500/20 hover:-translate-y-2">
                 <img 
                     src={img.src} 
                     alt="Teaching activity" 
@@ -120,7 +120,7 @@ const TeacherVolunteer = () => {
 
                     {/* RESPONSIBILITIES */}
                     <aside className="lg:col-span-5 lg:sticky lg:top-40 pt-20">
-                        <section className="bg-slate-900 rounded-[2.5rem] p-8 md:p-12 text-white shadow-2xl relative overflow-hidden group transition-all duration-500 hover:-translate-y-2 hover:shadow-blue-500/20 border-t-4 border-blue-600">
+                        <section className="bg-slate-900 dark:border dark:border-slate-800 rounded-[2.5rem] p-8 md:p-12 text-white shadow-2xl dark:shadow-none relative overflow-hidden group transition-all duration-500 hover:-translate-y-2 hover:shadow-blue-500/20 border-t-4 border-blue-600">
                             <h2 className="text-2xl font-bold mb-8 relative z-10 transition-colors group-hover:text-blue-400 tracking-tight italic">
                                 Activities
                             </h2>
@@ -141,7 +141,7 @@ const TeacherVolunteer = () => {
                             </ul>
                         </section>
 
-                        <div className="mt-8 p-6 bg-white rounded-[2rem] border-2 border-dashed border-blue-100 text-center group hover:border-blue-600 hover:bg-blue-50/50 transition-all duration-500 shadow-sm cursor-default">
+                        <div className="mt-8 p-6 bg-white dark:bg-slate-900 rounded-[2rem] border-2 border-dashed border-blue-100 dark:border-slate-800 text-center group hover:border-blue-600 hover:bg-blue-50/50 dark:hover:bg-slate-800 transition-all duration-500 shadow-sm dark:shadow-none cursor-default">
                             <p className="text-blue-400 group-hover:text-blue-600 font-black uppercase text-sm tracking-[0.3em] transition-all duration-500 group-hover:scale-105">
                                 #Education_Volunteer_2023
                             </p>

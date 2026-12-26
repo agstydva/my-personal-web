@@ -12,7 +12,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="w-full bg-[#0a0a0a] text-white pt-20 pb-10 relative overflow-hidden">
+    <footer className="w-full bg-[#0a0a0a] dark:bg-slate-950 dark:border-t dark:border-slate-800 text-white pt-20 pb-10 relative overflow-hidden">
       <div className="absolute top-0 right-0 w-[30%] h-[50%] bg-indigo-600/10 rounded-full blur-[120px] pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-24 relative z-10">
@@ -30,7 +30,7 @@ const Footer = () => {
             <div className="flex gap-4">
               <a
                 href="mailto:agastyadava01@gmail.com"
-                className="group relative inline-flex items-center gap-2 px-8 py-3 bg-white text-black font-bold rounded-full overflow-hidden transition-all duration-300 hover:bg-indigo-600 hover:text-white shadow-lg active:scale-95"
+                className="group relative inline-flex items-center gap-2 px-8 py-3 bg-white text-black font-bold rounded-full overflow-hidden transition-all duration-300 hover:bg-indigo-600 hover:text-white dark:bg-slate-800 dark:text-slate-100! dark:hover:bg-indigo-600 dark:hover:text-white! shadow-lg dark:shadow-none active:scale-95"
               >
                 <span className="relative z-10 text-xs uppercase tracking-wider">Get In Touch</span>
                 <svg
@@ -54,7 +54,7 @@ const Footer = () => {
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-gray-400 hover:text-white text-sm transition-colors duration-300 flex items-center group"
+                    className="text-gray-400 dark:text-slate-400! hover:text-white dark:hover:text-white! text-sm transition-colors duration-300 flex items-center group"
                   >
                     <span className="h-[1px] w-0 bg-indigo-500 group-hover:w-4 mr-0 group-hover:mr-3 transition-all duration-300"></span>
                     {link.name}
@@ -72,7 +72,7 @@ const Footer = () => {
             <div className="space-y-6">
               <a
                 href="mailto:agastyadava01@gmail.com"
-                className="flex items-center gap-4 text-gray-400 hover:text-white transition-all group"
+                className="flex items-center gap-4 text-gray-400 dark:text-slate-400! hover:text-white dark:hover:text-white! transition-all group"
               >
                 <div className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center group-hover:bg-indigo-600 transition-all duration-300">
                   <svg className="w-5 h-5 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -86,7 +86,7 @@ const Footer = () => {
                 href="https://wa.me/6287774436125"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 text-gray-400 hover:text-white transition-all group"
+                className="flex items-center gap-4 text-gray-400 dark:text-slate-400! hover:text-white dark:hover:text-white! transition-all group"
               >
                 <div className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center group-hover:bg-green-500 transition-all duration-300">
                   <svg className="w-5 h-5 group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24">
@@ -100,7 +100,7 @@ const Footer = () => {
                 href="https://www.linkedin.com/in/agastya-dava-nurrahman?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BKtJa0Sj3R4ajMT9cXdkFBA%3D%3D"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 text-gray-400 hover:text-white transition-all group"
+                className="flex items-center gap-4 text-gray-400 dark:text-slate-400! hover:text-white dark:hover:text-white! transition-all group"
               >
                 <div className="h-10 w-10 rounded-xl bg-white/5 flex items-center justify-center group-hover:bg-indigo-600 transition-all duration-300">
                   <svg className="w-5 h-5 group-hover:scale-110 transition-transform" fill="currentColor" viewBox="0 0 24 24">

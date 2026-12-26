@@ -19,7 +19,7 @@ const Sertifikat = () => {
     const scrollingList = [...certificates, ...certificates];
 
     return (
-        <section className="py-16 pb-32 bg-[#fcfcfc] overflow-hidden">
+        <section className="py-16 pb-32 bg-[#fcfcfc] dark:bg-slate-950 overflow-hidden transition-colors duration-300">
             <style>
                 {`
                     @keyframes scroll {
@@ -40,11 +40,11 @@ const Sertifikat = () => {
             {/* HEADER SECTION */}
             <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-24 xl:px-40 mb-12 text-center">
                 <div className="flex flex-col items-center justify-center gap-3">
-                    <h2 className="text-2xl sm:text-4xl font-bold text-gray-900 text-center tracking-tight">
+                    <h2 className="text-2xl sm:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center tracking-tight">
                         Certifications & Technical Training
                     </h2>
                     {/* <div className="w-16 h-1 bg-blue-600 rounded-full"></div> */}
-                    <p className="text-slate-500 font-medium max-w-5xl mx-auto leading-relaxed text-sm sm:text-base">
+                    <p className="text-slate-500 dark:text-slate-400 font-medium max-w-5xl mx-auto leading-relaxed text-sm sm:text-base">
                         A collection of professional certifications and completed courses focused on developing technical and analytical skills.
                     </p>
                 </div>
@@ -59,12 +59,12 @@ const Sertifikat = () => {
                             key={index} 
                             className="flex-shrink-0 w-[260px] md:w-[380px] group mr-2"
                         >
-                            <div className="bg-white p-3 rounded-[1.5rem] shadow-lg shadow-slate-200/50 border border-slate-100 transition-all duration-700 
-                                            group-hover:shadow-blue-500/15 group-hover:border-blue-200 group-hover:-translate-y-2 relative overflow-hidden">
+                            <div className="bg-white dark:bg-slate-900 p-3 rounded-[1.5rem] shadow-lg dark:shadow-none shadow-slate-200/50 border border-slate-100 dark:border-slate-800 transition-all duration-700 
+                                            group-hover:shadow-blue-500/15 group-hover:border-blue-200 dark:group-hover:border-indigo-500/50 group-hover:-translate-y-2 relative overflow-hidden">
                                 
                                 <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-[1.5rem] opacity-0 group-hover:opacity-5 transition duration-700 blur"></div>
 
-                                <div className="relative overflow-hidden rounded-xl aspect-[16/10] bg-slate-50 border border-slate-50">
+                                <div className="relative overflow-hidden rounded-xl aspect-[16/10] bg-slate-50 dark:bg-slate-800 border border-slate-50 dark:border-slate-800">
                                     <img 
                                         src={cert.img} 
                                         alt={cert.title} 
@@ -75,10 +75,10 @@ const Sertifikat = () => {
                                 </div>
 
                                 <div className="mt-4 px-2 pb-2 text-center">
-                                    <h3 className="text-xs md:text-sm font-bold text-slate-800 uppercase tracking-wider transition-colors duration-500 group-hover:text-blue-700 truncate">
+                                    <h3 className="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-50 uppercase tracking-wider transition-colors duration-500 group-hover:text-blue-700 dark:group-hover:text-indigo-400 truncate">
                                         {cert.title}
                                     </h3>
-                                    <div className="relative h-1 w-8 bg-blue-100 mt-3 mx-auto rounded-full overflow-hidden transition-all duration-500 group-hover:w-16">
+                                    <div className="relative h-1 w-8 bg-blue-100 dark:bg-slate-800 mt-3 mx-auto rounded-full overflow-hidden transition-all duration-500 group-hover:w-16">
                                         <div className="absolute inset-0 bg-blue-600 translate-x-[-100%] group-hover:translate-x-[0%] transition-transform duration-700"></div>
                                     </div>
                                 </div>
@@ -88,8 +88,8 @@ const Sertifikat = () => {
                 </div>
 
                 {/* Fade effect */}
-                <div className="absolute inset-y-0 left-0 w-20 md:w-48 bg-gradient-to-r from-[#fcfcfc] via-[#fcfcfc]/80 to-transparent z-10 pointer-events-none"></div>
-                <div className="absolute inset-y-0 right-0 w-20 md:w-48 bg-gradient-to-l from-[#fcfcfc] via-[#fcfcfc]/80 to-transparent z-10 pointer-events-none"></div>
+                <div className="absolute inset-y-0 left-0 w-20 md:w-48 bg-gradient-to-r from-[#fcfcfc] via-[#fcfcfc]/80 dark:from-slate-950 dark:via-slate-950/80 to-transparent z-10 pointer-events-none"></div>
+                <div className="absolute inset-y-0 right-0 w-20 md:w-48 bg-gradient-to-l from-[#fcfcfc] via-[#fcfcfc]/80 dark:from-slate-950 dark:via-slate-950/80 to-transparent z-10 pointer-events-none"></div>
             </div>
         </section>
     );

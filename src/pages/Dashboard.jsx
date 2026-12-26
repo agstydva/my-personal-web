@@ -28,14 +28,14 @@ const skillData = [
     { name: 'Looker Studio', image: '/images/looker-studio-logo.png' },
     { name: 'Laravel', image: '/images/laravel.png' },
     { name: 'Microsoft Office', image: '/images/office.png' },
-    { name: 'Next Js', image: '/images/nextjs.png' },
+    { name: 'Next Js', image: '/images/nextjs.png', darkBackdrop: true },
     { name: 'Dart', image: '/images/dart.png' },
     { name: 'Colab', image: '/images/google-colab-icon.webp' },
     { name: 'Power Bi', image: '/images/power-bi.png' },
     { name: 'Jetpack Compose', image: '/images/jetpack compose icon_RGB.png' },
-    { name: 'Notion', image: '/images/notion.png' },
+    { name: 'Notion', image: '/images/notion.png', darkBackdrop: true },
     { name: 'PostgreSQL', image: '/images/postgresql.png' },
-    { name: 'CapCut', image: '/images/capcut.png' },
+    { name: 'CapCut', image: '/images/capcut.png', darkBackdrop: true },
 ];
 
 const educationData = [
@@ -89,7 +89,7 @@ const EducationCard = ({ institution, degree, address, websiteUrl, imageSrc }) =
                 href={websiteUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2 md:px-6 md:py-2.5 bg-white text-black hover:bg-indigo-500 hover:text-white rounded-full text-xs md:text-sm font-bold transition-all duration-300"
+                className="inline-flex items-center gap-2 px-5 py-2 md:px-6 md:py-2.5 bg-white text-black hover:bg-indigo-500 hover:text-white dark:bg-slate-800 dark:text-slate-100! dark:hover:bg-indigo-600 dark:hover:text-white! rounded-full text-xs md:text-sm font-bold transition-all duration-300"
             >
                 Visit Institution
                 <svg className="w-3 h-3 md:w-4 md:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -138,7 +138,7 @@ const workingExperienceData = [
 ];
 
 const WorkingExperienceCard = ({ exp }) => (
-    <div className="group bg-white rounded-xl shadow-xl overflow-hidden border border-gray-200 w-full max-w-5xl mx-auto transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:border-indigo-300">
+    <div className="group bg-white dark:bg-slate-900 rounded-xl shadow-xl dark:shadow-none overflow-hidden border border-gray-200 dark:border-slate-800 w-full max-w-5xl mx-auto transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:border-indigo-300 dark:hover:border-indigo-500/50">
         <div className="flex flex-col lg:flex-row">
             <div className="w-full lg:w-1/2 h-48 lg:h-auto flex-shrink-0 overflow-hidden relative">
                 <img
@@ -160,22 +160,22 @@ const WorkingExperienceCard = ({ exp }) => (
                             className={`${exp.logoSize || 'w-6 h-6 md:w-8 md:h-8'} object-contain transition-transform duration-300 group-hover:scale-110`}
                             onError={(e) => { e.target.style.display = 'none'; }}
                         />
-                        <h3 className="text-lg md:text-xl font-bold text-gray-900 group-hover:text-indigo-700 transition-colors">
+                        <h3 className="text-lg md:text-xl font-bold text-gray-900 dark:text-slate-50 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition-colors">
                             {exp.company}
                         </h3>
                     </div>
 
-                    <p className="text-md md:text-lg font-semibold text-gray-700 mb-1">{exp.role}</p>
-                    <p className="text-xs md:text-sm text-gray-500 mb-3 md:mb-4">{exp.period}</p>
+                    <p className="text-md md:text-lg font-semibold text-gray-700 dark:text-indigo-400 mb-1">{exp.role}</p>
+                    <p className="text-xs md:text-sm text-gray-500 dark:text-slate-400 mb-3 md:mb-4">{exp.period}</p>
 
-                    <p className="text-gray-600 text-xs md:text-sm leading-relaxed">
+                    <p className="text-gray-600 dark:text-slate-300 text-xs md:text-sm leading-relaxed">
                         {exp.description}
                     </p>
                 </div>
 
                 <Link
                     to={exp.disabled ? '/under-construction' : exp.path}
-                    className="mt-6 self-start inline-flex items-center justify-center w-full md:w-auto py-2.5 px-8 bg-slate-900 hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+                    className="mt-6 self-start inline-flex items-center justify-center w-full md:w-auto py-2.5 px-8 bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
                 >
                     View Working Experience
                 </Link>
@@ -233,7 +233,8 @@ const Dashboard = () => {
             url: 'https://github.com/agstydva',
             image: '/images/github.webp',
             bgColor: 'bg-white',
-            altText: 'GitHub Logo'
+            altText: 'GitHub Logo',
+            darkBackdrop: true
         },
         {
             name: 'Kaggle',
@@ -245,7 +246,7 @@ const Dashboard = () => {
     ];
 
     return (
-        <div className="min-h-screen bg-gray-50 font-sans text-gray-800 overflow-x-hidden">
+        <div className="min-h-screen bg-gray-50 dark:bg-slate-950 font-sans text-gray-800 dark:text-slate-300 overflow-x-hidden transition-colors duration-300">
             <style>{`
                 @keyframes popBlur {
                     0% { opacity: 0; transform: translateY(20px) scale(0.9); filter: blur(10px); }
@@ -301,7 +302,7 @@ const Dashboard = () => {
                 {/* HERO SECTION */}
                 <section id="home" className="flex flex-col md:flex-row items-center justify-between px-6 sm:px-12 lg:px-8 py-16 gap-14 max-w-7xl mx-auto">
                     <div className="w-full md:w-3/5 text-center md:text-left order-2 md:order-1">
-                        <h1 className="mb-4 font-extrabold text-gray-900 leading-tight">
+                        <h1 className="mb-4 font-extrabold text-gray-900 dark:text-slate-50 leading-tight">
                             <div className="h-15 flex items-center mb-2 overflow-visible justify-center md:justify-start">
                                 <span
                                     key={currentGreetingIndex}
@@ -310,24 +311,24 @@ const Dashboard = () => {
                                     {greetings[currentGreetingIndex]}
                                 </span>
                             </div>
-                            <span className="block text-gray-900 mt-4 text-3xl md:text-5xl">I'm Dava,</span>
+                            <span className="block text-gray-900 dark:text-slate-50 mt-4 text-3xl md:text-5xl">I'm Dava,</span>
 
                             <div className="inline-block">
-                                <span className="block text-indigo-600 mt-4 animate-typing text-2xl md:text-4xl">
+                                <span className="block text-indigo-600 dark:text-indigo-400 mt-4 animate-typing text-2xl md:text-4xl">
                                     Computer Science Student
                                 </span>
                             </div>
                         </h1>
 
-                        <p className="mb-6 text-lg leading-relaxed text-gray-600 mt-6">
-                            A Computer Science student at <span className="font-semibold text-gray-800">Universitas Negeri Jakarta</span> with strong interests in <span className="font-semibold text-gray-800">Data Analyst, Fullstack Development, Business Analyst, and Industrial Digitalization & Automation</span>, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions.
+                        <p className="mb-6 text-lg leading-relaxed text-gray-600 dark:text-slate-300 mt-6">
+                            A Computer Science student at <span className="font-semibold text-gray-800 dark:text-slate-100">Universitas Negeri Jakarta</span> with strong interests in <span className="font-semibold text-gray-800 dark:text-slate-100">Data Analyst, Fullstack Development, Business Analyst, and Industrial Digitalization & Automation</span>, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions.
                         </p>
 
                         <div className="mt-10 flex flex-wrap justify-center md:justify-start gap-4">
                             <a
                                 href="/CV_For_Web_Agastya_Dava_Nurrahman.pdf"
                                 download
-                                className="flex items-center gap-2 bg-white text-gray-900 border border-gray-200 px-6 py-3 rounded-xl font-bold text-sm shadow-md hover:border-indigo-500 hover:text-indigo-600 hover:-translate-y-1 transition-all duration-300"
+                                className="flex items-center gap-2 bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100! border border-gray-200 dark:border-slate-800 px-6 py-3 rounded-xl font-bold text-sm shadow-md dark:shadow-none hover:border-indigo-500 hover:text-indigo-600 dark:hover:border-indigo-500 dark:hover:text-indigo-400! hover:-translate-y-1 transition-all duration-300"
                             >
                                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a2 2 0 002 2h12a2 2 0 002-2v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
                                 Download Resume
@@ -336,7 +337,7 @@ const Dashboard = () => {
                             <a
                                 href="/Portfolio_Agastya_Dava_Nurrahman.pdf"
                                 download
-                                className="flex items-center gap-2 bg-white text-gray-900 border border-gray-200 px-6 py-3 rounded-xl font-bold text-sm shadow-md hover:border-indigo-500 hover:text-indigo-600 hover:-translate-y-1 transition-all duration-300"
+                                className="flex items-center gap-2 bg-white dark:bg-slate-900 text-gray-900 dark:text-slate-100! border border-gray-200 dark:border-slate-800 px-6 py-3 rounded-xl font-bold text-sm shadow-md dark:shadow-none hover:border-indigo-500 hover:text-indigo-600 dark:hover:border-indigo-500 dark:hover:text-indigo-400! hover:-translate-y-1 transition-all duration-300"
                             >
                                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
                                 Download Portfolio
@@ -345,8 +346,8 @@ const Dashboard = () => {
 
                         <div className="mt-8 flex justify-center md:justify-start space-x-5">
                             {socialLinks.map((link, index) => (
-                                <a key={index} href={link.url} target="_blank" rel="noopener noreferrer" className="group flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-lg border border-gray-100 transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-110 hover:shadow-indigo-500/30 hover:border-indigo-100">
-                                    <img src={link.image} alt={link.altText} className="h-8 w-8 object-contain transition-transform duration-300 group-hover:scale-110" />
+                                <a key={index} href={link.url} target="_blank" rel="noopener noreferrer" className="group flex h-14 w-14 items-center justify-center rounded-full bg-white dark:bg-slate-900 shadow-lg dark:shadow-none border border-gray-100 dark:border-slate-800 transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-110 hover:shadow-indigo-500/30 hover:border-indigo-100 dark:hover:border-indigo-500/50">
+                                    <img src={link.image} alt={link.altText} className={`h-8 w-8 object-contain transition-transform duration-300 group-hover:scale-110 ${link.darkBackdrop ? 'dark:bg-white dark:rounded-full dark:p-1' : ''}`} />
                                 </a>
                             ))}
                         </div>
@@ -356,14 +357,14 @@ const Dashboard = () => {
                     <div className="w-full md:w-2/5 flex justify-center order-1 md:order-2 mb-10 md:mb-0 relative">
                         <div className="relative group cursor-pointer z-10">
                             {/* Breathe shapes */}
-                            <div className="absolute right-0 top-5 h-32 w-32 -translate-y-1/2 translate-x-1/2 rounded-full bg-indigo-200/80 animate-breathe transition-transform duration-500 group-hover:translate-x-3 group-hover:-translate-y-3"></div>
-                            <div className="absolute bottom-5 left-0 h-24 w-24 -translate-x-1/2 translate-y-1/2 rounded-full bg-purple-200/80 animate-breathe-delayed transition-transform duration-500 group-hover:-translate-x-3 group-hover:translate-y-3"></div>
+                            <div className="absolute right-0 top-5 h-32 w-32 -translate-y-1/2 translate-x-1/2 rounded-full bg-indigo-200/80 dark:bg-indigo-500/20 animate-breathe transition-transform duration-500 group-hover:translate-x-3 group-hover:-translate-y-3"></div>
+                            <div className="absolute bottom-5 left-0 h-24 w-24 -translate-x-1/2 translate-y-1/2 rounded-full bg-purple-200/80 dark:bg-purple-500/20 animate-breathe-delayed transition-transform duration-500 group-hover:-translate-x-3 group-hover:translate-y-3"></div>
 
                             <img
                                 src="/images/me.jpeg"
                                 alt="Profile"
-                                className="relative z-20 h-64 w-64 md:h-85 md:w-85 rounded-full border-4 border-white object-cover shadow-2xl transition-all duration-500 ease-out 
-                                        group-hover:scale-105 group-hover:rotate-2 group-hover:shadow-[0_20px_50px_rgba(79,70,229,0.4)] group-hover:border-indigo-50"
+                                className="relative z-20 h-64 w-64 md:h-85 md:w-85 rounded-full border-4 border-white dark:border-slate-800 object-cover shadow-2xl transition-all duration-500 ease-out 
+                                        group-hover:scale-105 group-hover:rotate-2 group-hover:shadow-[0_20px_50px_rgba(79,70,229,0.4)] group-hover:border-indigo-50 dark:group-hover:border-indigo-500/50"
                             />
 
                             {/* Orbit dots */}
@@ -377,7 +378,7 @@ const Dashboard = () => {
                     </div>
                 </section>
 
-                <hr className="my-10 border-gray-200" />
+                <hr className="my-10 border-gray-200 dark:border-slate-800" />
 
                 {/* SKILLS SECTION */}
                 <section id="skills" className="py-10 px-4 md:px-10 lg:px-20 xl:px-40">
@@ -385,10 +386,10 @@ const Dashboard = () => {
 
                     <ScrollReveal animation="fade-up" duration={800}>
                         <div className="flex flex-col items-center justify-center gap-3">
-                            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 text-center">
+                            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center">
                                 Tech Stack
                             </h2>
-                            <p className="text-slate-500 font-medium max-w-6xl mx-auto mb-12 leading-relaxed text-sm sm:text-base text-center">
+                            <p className="text-slate-500 dark:text-slate-400 font-medium max-w-6xl mx-auto mb-12 leading-relaxed text-sm sm:text-base text-center">
                                 Tools I Frequently Use.
                             </p>
                         </div>
@@ -406,16 +407,16 @@ const Dashboard = () => {
                                         className="group"
                                     >
                                         <div className="flex flex-col items-center cursor-pointer transition-all duration-300 w-16 sm:w-20">
-                                            <div className="mb-3 flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-2xl bg-white border border-transparent shadow-md transition-all duration-300 ease-out 
-                                                            group-hover:-translate-y-2 group-hover:shadow-[0_8px_30px_rgb(79,70,229,0.2)] group-hover:border-indigo-200 group-hover:bg-indigo-50/30">
+                                            <div className="mb-3 flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-2xl bg-white dark:bg-slate-900 border border-transparent dark:border-slate-800 shadow-md dark:shadow-none transition-all duration-300 ease-out 
+                                                            group-hover:-translate-y-2 group-hover:shadow-[0_8px_30px_rgb(79,70,229,0.2)] group-hover:border-indigo-200 dark:group-hover:border-indigo-500/50 group-hover:bg-indigo-50/30 dark:group-hover:bg-slate-800">
                                                 <img
                                                     src={skill.image}
                                                     alt={skill.name}
-                                                    className="h-8 w-8 sm:h-10 sm:w-10 object-contain transition-transform duration-300 group-hover:scale-110"
+                                                    className={`h-8 w-8 sm:h-10 sm:w-10 object-contain transition-transform duration-300 group-hover:scale-110 ${skill.darkBackdrop ? 'dark:bg-white dark:rounded-lg dark:p-1' : ''}`}
                                                     onError={(e) => { e.target.style.display = 'none' }}
                                                 />
                                             </div>
-                                            <span className="text-xs sm:text-sm font-medium text-gray-600 transition-colors duration-300 group-hover:text-indigo-600 group-hover:font-semibold text-center px-1">
+                                            <span className="text-xs sm:text-sm font-medium text-gray-600 dark:text-slate-300 transition-colors duration-300 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 group-hover:font-semibold text-center px-1">
                                                 {skill.name}
                                             </span>
                                         </div>
@@ -426,16 +427,16 @@ const Dashboard = () => {
                     </div>
                 </section>
 
-                <hr className="my-10 border-gray-200" />
+                <hr className="my-10 border-gray-200 dark:border-slate-800" />
 
                 <section id="working-experience" className="py-10">
 
                     <ScrollReveal animation="fade-up" duration={800}>
                         <div className="flex flex-col items-center justify-center gap-3">
-                            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 text-center">
+                            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center">
                                 Working Experience
                             </h2>
-                            <p className="text-slate-500 font-medium max-w-3xl mx-auto mb-12 leading-relaxed text-sm sm:text-base text-center">
+                            <p className="text-slate-500 dark:text-slate-400 font-medium max-w-3xl mx-auto mb-12 leading-relaxed text-sm sm:text-base text-center">
                                 Summary of internship and work experiences that contributed to the development of practical skills, professionalism, and teamwork.
                             </p>
                         </div>
@@ -448,14 +449,14 @@ const Dashboard = () => {
                     ))}
                 </section>
 
-                <hr className="my-10 border-gray-200" />
+                <hr className="my-10 border-gray-200 dark:border-slate-800" />
                 <ProjectExperience />
             </main>
 
             {/* <hr className="my-10 border-gray-200" /> */}
             <Sertifikat />
 
-            <section id="education" className="w-full py-24 bg-[#0a0a0a] relative overflow-hidden">
+            <section id="education" className="w-full py-24 bg-[#0a0a0a] dark:bg-slate-900/50 dark:border-y dark:border-slate-800 relative overflow-hidden">
                 <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
                     <div className="absolute top-[-10%] left-[-5%] w-[40%] h-[40%] bg-indigo-600/10 rounded-full blur-[120px]"></div>
                     <div className="absolute bottom-[-10%] right-[-5%] w-[40%] h-[40%] bg-purple-600/10 rounded-full blur-[120px]"></div>
@@ -473,10 +474,10 @@ const Dashboard = () => {
                 </div>
             </section>
 
-            <hr className="my-10 border-gray-200" />
+            <hr className="my-10 border-gray-200 dark:border-slate-800" />
             <Organization />
 
-            <hr className="my-10 border-gray-200" />
+            <hr className="my-10 border-gray-200 dark:border-slate-800" />
             <Footer />
 
         </div>

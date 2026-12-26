@@ -186,7 +186,7 @@ const organizationData = [
 ];
 
 const OrganizationCard = ({ org }) => (
-    <div className="group bg-white rounded-lg shadow-xl overflow-hidden border border-gray-200 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-gray-300 flex flex-col h-full">
+    <div className="group bg-white dark:bg-slate-900 rounded-lg shadow-xl dark:shadow-none overflow-hidden border border-gray-200 dark:border-slate-800 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-gray-300 dark:hover:border-indigo-500/50 flex flex-col h-full">
 
         {/* IMAGE CONTAINER */}
         <div className="h-40 w-full relative overflow-hidden">
@@ -201,7 +201,7 @@ const OrganizationCard = ({ org }) => (
         </div>
 
         <div className="p-4 flex flex-col flex-grow">
-            <h3 className="text-lg font-bold text-gray-900 mb-4 line-clamp-2 min-h-[3.5rem] group-hover:text-black transition-colors">
+            <h3 className="text-lg font-bold text-gray-900 dark:text-slate-50 mb-4 line-clamp-2 min-h-[3.5rem] group-hover:text-black dark:group-hover:text-indigo-400 transition-colors">
                 {org.role}
             </h3>
 
@@ -216,22 +216,22 @@ const OrganizationCard = ({ org }) => (
                 </div>
 
                 <div className="flex-grow">
-                    <p className="text-sm font-semibold text-gray-700 leading-tight">
+                    <p className="text-sm font-semibold text-gray-700 dark:text-indigo-400 leading-tight">
                         {org.organization}
                     </p>
-                    <p className="text-xs text-gray-500 mt-1">
+                    <p className="text-xs text-gray-500 dark:text-slate-400 mt-1">
                         {org.period}
                     </p>
                 </div>
             </div>
 
-            <p className="text-sm text-gray-600 mb-4 line-clamp-3">
+            <p className="text-sm text-gray-600 dark:text-slate-300 mb-4 line-clamp-3">
                 Click the button below to see the full details of my contribution and activities in this role.
             </p>
 
             <Link
                 to={org.path}
-                className="w-full mt-auto py-2 text-sm block text-center bg-slate-900 hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+                className="w-full mt-auto py-2 text-sm block text-center bg-slate-900 dark:bg-slate-700 hover:bg-indigo-600 dark:hover:bg-indigo-600 text-white! rounded-lg font-medium shadow-sm hover:shadow-md transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
             >
                 View Activities
             </Link>
@@ -241,14 +241,14 @@ const OrganizationCard = ({ org }) => (
 
 const Organization = () => {
     return (
-        <section id="organization" className="px-6 sm:px-12 lg:px-24 xl:px-40 py-10">
+        <section id="organization" className="px-6 sm:px-12 lg:px-24 xl:px-40 py-10 dark:bg-slate-950 transition-colors duration-300">
 
             <ScrollReveal animation="fade-up" duration={800}>
                 <div className="flex flex-col items-center justify-center gap-3">
-                    <h2 className="text-3xl md:text-4xl font-bold text-gray-900 text-center">
+                    <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-50 text-center">
                         Organization, Committee, & Volunteer Experience
                     </h2>
-                    <p className="text-slate-500 font-medium max-w-6xl mx-auto mb-10 leading-relaxed text-sm sm:text-base text-center">
+                    <p className="text-slate-500 dark:text-slate-400 font-medium max-w-6xl mx-auto mb-10 leading-relaxed text-sm sm:text-base text-center">
                         Summary of organizational, committee, and volunteer experiences focused on leadership growth and personal and professional development.
                     </p>
                 </div>
