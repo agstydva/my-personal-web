@@ -111,7 +111,8 @@ const workingExperienceData = [
         logoSrc: '/images/taci_logo.png',
         path: '/work/taci',
         disabled: true,
-        imagePosition: 'right center'
+        imagePosition: 'right center',
+        logoSize: 'w-12 h-12 md:w-16 md:h-16'
     },
     {
         id: 2,
@@ -156,7 +157,7 @@ const WorkingExperienceCard = ({ exp }) => (
                         <img
                             src={exp.logoSrc}
                             alt={`${exp.company} Logo`}
-                            className="w-6 h-6 md:w-8 md:h-8 object-contain transition-transform duration-300 group-hover:scale-110"
+                            className={`${exp.logoSize || 'w-6 h-6 md:w-8 md:h-8'} object-contain transition-transform duration-300 group-hover:scale-110`}
                             onError={(e) => { e.target.style.display = 'none'; }}
                         />
                         <h3 className="text-lg md:text-xl font-bold text-gray-900 group-hover:text-indigo-700 transition-colors">
@@ -321,7 +322,7 @@ const Dashboard = () => {
                         </h1>
 
                         <p className="mb-6 text-lg leading-relaxed text-gray-600 mt-6">
-                            A Computer Science student at <b>Universitas Negeri Jakarta</b> with strong interests in Data Analyst, Data Visualization, Web Development, and Business Analyst, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions.
+                            A Computer Science student at <b>Universitas Negeri Jakarta</b> with strong interests in Data Analyst, Fullstack Development, Business Analyst, and Industrial Digitalization & Automation, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions.
                         </p>
 
                         <div className="mt-10 flex flex-wrap justify-center md:justify-start gap-4">
