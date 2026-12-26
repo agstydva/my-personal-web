@@ -322,7 +322,7 @@ const Dashboard = () => {
                         </h1>
 
                         <p className="mb-6 text-lg leading-relaxed text-gray-600 mt-6">
-                            A Computer Science student at <b>Universitas Negeri Jakarta</b> with strong interests in Data Analyst, Fullstack Development, Business Analyst, and Industrial Digitalization & Automation, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions.
+                            A Computer Science student at <b>Universitas Negeri Jakarta</b> with strong interests in <b>Data Analyst, Fullstack Development, Business Analyst, and Industrial Digitalization & Automation</b>, driven by a high motivation for continuous learning and self improvement, and passionate about applying technical, analytical, and collaborative problem solving skills to deliver impactful real world solutions.
                         </p>
 
                         <div className="mt-10 flex flex-wrap justify-center md:justify-start gap-4">
